@@ -1,0 +1,2 @@
+import { env, me } from '@/lib/core';
+export async function GET(_: Request, { params }: { params: Promise<{ name: string }> }) { const n = (await params).name; if (!(await me()) || !/^[0-9a-f-]{36}\.(webp|png|jpg|gif)$/.test(n)) return new Response('Not found', { status: 404 }); const o = await (await env()).RECEIPTS.get('media/' + n); return o ? new Response(await o.arrayBuffer(), { headers: { 'content-type': o.httpMetadata?.contentType ?? 'image/webp', 'cache-control': 'private, max-age=86400' } }) : new Response('Not found', { status: 404 }); }

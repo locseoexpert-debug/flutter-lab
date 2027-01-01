@@ -1,0 +1,12 @@
+---
+import { prices } from '../lib/db';
+const { market } = Astro.props as { market: 'global' | 'pk' };
+const pk = market === 'pk', p = await prices(market), a = p.by.app, t = p.tok;
+---
+<div class="bill"><h3>{pk ? 'Business app ka bill' : 'Your bill for the business app'}</h3><p>{pk ? 'Ek dafa. Har mahine ki koi fee nahi.' : 'One time. No monthly fee to us.'}</p>
+<dl>
+{(pk ? [['Android aur iPhone app', 'Aap ke naam, logo aur rang mein', 'Shamil'], ['Orders ya booking', 'Saaf message aap ke phone par', 'Shamil'], ['Price panel', 'Rate aur stock khud badlein', 'Shamil'], ['Store mein upload', 'Play Store aur App Store', 'Shamil'], ['Source code', 'App mukammal hone par aap ka', 'Shamil'], ['Har order par commission', '', 'PKR 0']] : [['iPhone and Android app', 'With your name, logo and colours', 'Included'], ['Orders or booking', 'Each one reaches your phone as a clear message', 'Included'], ['Price panel', 'Change prices and stock yourself', 'Included'], ['Store submission', 'App Store and Google Play', 'Included'], ['Source code', 'Yours when the app is complete', 'Included'], ['Commission on your orders', '', '$0']]).map(([n, d, v]) => <div><dt>{n}{d && <small>{d}</small>}</dt><dd>{v}</dd></div>)}
+<div class="sum"><dt>Total</dt><dd>{t.app}</dd></div>
+<div><dt>{pk ? 'Shuru karne ke liye' : 'To begin'}</dt><dd>{t.deposit}</dd></div>
+<div><dt>{pk ? 'Apne phone par test ke baad' : 'After you test it on your phone'}</dt><dd>{t.balance}</dd></div>
+</dl><a class="btn" href={pk ? '/pk/order/?need=app' : '/start/?need=app'}>{pk ? `${t.deposit} se shuru karein` : 'Get a quote and invoice'}</a></div>

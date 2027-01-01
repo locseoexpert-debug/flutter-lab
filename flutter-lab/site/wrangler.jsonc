@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "flutter-lab-site",
+  "main": "@astrojs/cloudflare/entrypoints/server",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./dist", "binding": "ASSETS" },
+  "observability": { "enabled": true },
+  // "npm run setup" writes your own database id here.
+  "d1_databases": [{ "binding": "DB", "database_name": "flutter-lab-d1", "database_id": "29c9e00d-2cdf-404d-9050-5ed93b932bb7", "migrations_dir": "../db/migrations" }],
+  "r2_buckets": [{ "binding": "RECEIPTS", "bucket_name": "flutter-lab-receipts-r2" }]
+}

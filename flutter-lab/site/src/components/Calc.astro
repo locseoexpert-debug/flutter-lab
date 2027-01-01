@@ -1,0 +1,21 @@
+---
+import { prices } from '../lib/db';
+const { market } = Astro.props as { market: 'global' | 'pk' };
+const pk = market === 'pk', p = await prices(market);
+---
+<div class="calc" data-calc data-price={p.by.app.price / 100} data-pk={pk ? '' : undefined}>
+  <form onsubmit="return false">
+    <label><span>{pk ? 'Mahine mein purane customers ke orders' : 'Repeat orders each month'}<output data-o="n"></output></span><input type="range" name="n" min="10" max="600" step="10" value={pk ? 150 : 200}></label>
+    <label><span>{pk ? 'Average bill' : 'Average order'}<output data-o="b"></output></span><input type="range" name="b" min={pk ? 300 : 8} max={pk ? 6000 : 90} step={pk ? 100 : 1} value={pk ? 1200 : 28}></label>
+    <label><span>{pk ? 'Platform ka commission' : 'Platform commission'}<output data-o="c"></output></span><input type="range" name="c" min="5" max="35" value="25"></label>
+  </form>
+  <div class="out" aria-live="polite"><p>{pk ? 'In orders par commission, har mahine' : 'Commission on those orders, each month'}</p><b data-o="t"></b><p data-o="w"></p></div>
+</div>
+<script>
+  const c = document.querySelector<HTMLElement>('[data-calc]')!, pk = 'pk' in c.dataset, f = c.querySelector('form')!, set = (k: string, v: string) => (c.querySelector(`[data-o=${k}]`)!.textContent = v);
+  const m = (v: number) => (pk ? 'PKR ' : '$') + Math.round(v).toLocaleString('en-US');
+  const run = () => { const v = (k: string) => +(f.elements.namedItem(k) as HTMLInputElement).value, t = (v('n') * v('b') * v('c')) / 100, w = +c.dataset.price! / t;
+    set('n', String(v('n'))); set('b', m(v('b'))); set('c', v('c') + '%'); set('t', m(t));
+    const mo = Math.max(1, Math.ceil(w)); set('w', pk ? (mo > 12 ? 'App ki qeemat wapas aane mein ek saal se zyada lagega. Abhi app zaroori nahi.' : `Itne orders apni app par aayen to app ki qeemat ${mo === 1 ? 'pehle hi mahine' : mo + ' mahine'} mein poori.`) : mo > 12 ? 'The app would take more than a year to pay for itself. Wait for now.' : `If these orders move to your own app, it pays for itself in ${mo === 1 ? 'the first month' : mo + ' months'}.`); };
+  f.addEventListener('input', run); run();
+</script>

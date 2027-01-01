@@ -1,0 +1,6 @@
+---
+import { globalTrades, pkTrades } from '../lib/trades';
+const { market, only } = Astro.props as { market: 'global' | 'pk'; only?: string[] };
+const src = market === 'pk' ? pkTrades : globalTrades, base = market === 'pk' ? '/pk/business-app/' : '/business-app/';
+---
+<ul class="trades">{Object.entries(src).filter(([k]) => !only || only.includes(k)).map(([k, t]) => <li><a href={`${base}${k}/`}><img src={`/img/e/${t.items[0][0]}.webp`} alt="" width="52" height="52" loading="lazy">{t.label}</a></li>)}</ul>

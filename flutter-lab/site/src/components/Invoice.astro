@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import { db, freshSettings, money } from '../lib/db';
+import { payNames } from '../lib/forms';
+const { market } = Astro.props as { market: 'global' | 'pk' };
+const pk = market === 'pk', tk = Astro.params.token ?? '', q = Astro.url.searchParams;
+const inv: any = /^[0-9a-f]{40}$/.test(tk) ? await db().prepare("SELECT i.*, c.name, c.business, c.email, c.place FROM invoices i JOIN customers c ON c.id=i.customer_id WHERE i.token=? AND i.market=? AND i.status NOT IN ('draft','void')").bind(tk, market).first() : null;
+if (!inv) Astro.response.status = 404;
+const s = await freshSettings(), no = inv ? 'FL-' + (1000 + inv.id) : '', items = inv ? JSON.parse(inv.items) : [], b0 = inv?.bill ? JSON.parse(inv.bill) : null;
+const bill = inv && (inv.note.startsWith('Bill to: ') ? { to: inv.note.slice(9), name: b0?.name ?? inv.name, place: b0?.place ?? inv.place } : b0 ?? { to: inv.business || inv.name, name: inv.name, place: inv.place });
+const methods = (pk ? ['sadapay', 'nayapay', 'hbl'].filter((m) => s[`pk_${m}_on`] === '1') : ['payoneer', 'usd_bank', 'remitly'].filter((m) => s[{ payoneer: 'g_payoneer_on', usd_bank: 'g_usd_on', remitly: 'g_remitly_on' }[m]!] === '1'));
+const m = methods.includes(q.get('m') ?? '') ? q.get('m')! : inv && methods.includes(inv.method) ? inv.method : methods[0] ?? '';
+const amount = inv ? money(inv.total, inv.currency) : '';
+const link = inv && /^https:\/\//.test(inv.pay_link) ? inv.pay_link : '';
+const rows: [string, string][] = ({
+  sadapay: [['Account title', s.pk_sadapay_title], ['SadaPay number', s.pk_sadapay_number], ['IBAN', s.pk_sadapay_iban]], nayapay: [['Account title', s.pk_nayapay_title], ['NayaPay number', s.pk_nayapay_number], ['IBAN', s.pk_nayapay_iban]],
+  hbl: [['Bank', 'Habib Bank Limited (HBL)'], ['Account title', s.pk_hbl_title], ['Account number', s.pk_hbl_number], ['IBAN', s.pk_hbl_iban]],
+  payoneer: [['Payoneer email', s.g_payoneer_email]], usd_bank: [['Account holder', s.g_usd_holder], ['Bank', s.g_usd_bank], ['Routing number (ABA)', s.g_usd_routing], ['Account number', s.g_usd_account], ['Account type', s.g_usd_type], ['Bank address', s.g_usd_address]],
+  remitly: [['Recipient', s.g_remitly_name], ['Country', s.g_remitly_name ? 'Pakistan' : ''], ['Bank', s.g_remitly_bank], ['IBAN', s.g_remitly_iban], ['Recipient phone', s.g_remitly_phone]],
+} as Record<string, [string, string][]>)[m]?.filter((r) => r[1]) ?? [];
+const ready = ({ sadapay: s.pk_sadapay_number || s.pk_sadapay_iban, nayapay: s.pk_nayapay_number || s.pk_nayapay_iban, hbl: s.pk_hbl_number || s.pk_hbl_iban, payoneer: link || s.g_payoneer_email, usd_bank: s.g_usd_account, remitly: s.g_remitly_iban } as Record<string, string>)[m];
+const wa = `https://wa.me/${s.whatsapp}?text=${encodeURIComponent(pk ? `Assalam o alaikum. Invoice ${no}, ${amount}. Payment ki details bhej dein.` : `Hi, I am ready to pay invoice ${no}, ${amount}. Please send the payment details.`)}`;
+const L = pk ? { paid: 'Payment mil gayi', review: 'Payment check ho rahi hai', due: 'Payment baqi hai' } : { paid: 'Paid', review: 'We are checking your payment', due: 'Waiting for payment' };
+const err = { size: pk ? 'File 5 MB se chhoti honi chahiye.' : 'The file must be under 5 MB.', type: pk ? 'Sirf JPG, PNG, WebP ya PDF bhejein.' : 'Send a JPG, PNG, WebP or PDF file.', empty: pk ? 'Screenshot ya reference number dein.' : 'Add a file or a reference number.', busy: pk ? 'Thori der baad koshish karein.' : 'Wait a while and try again.' }[q.get('err') ?? ''];
+const date = (d: string) => new Date(d.includes('T') ? d : d.replace(' ', 'T') + 'Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Karachi' });
+---
+<Base market={market} title={inv ? `Invoice ${no} | Flutter Lab` : 'Invoice not found | Flutter Lab'} description="Flutter Lab invoice" noindex pair={null} bar={false}>
+{!inv ? <section><div class="narrow stack"><h1>{pk ? 'Yeh invoice nahi mila' : 'We cannot find this invoice'}</h1><p class="lead">{pk ? 'Link poora copy karein, ya WhatsApp par apna order number bhejein.' : 'Copy the whole link from your message, or write to us with your invoice number.'}</p><a class="btn" href={'https://wa.me/' + s.whatsapp}>WhatsApp</a></div></section> :
+<section style="padding-top:48px"><div class="wrap form-row">
+  <div class="paper">
+    <div class="paper-top"><div><h1 style="font-size:38px">Invoice {no}</h1><p style="color:var(--mute);margin-top:6px">{date(inv.sent_at || inv.created)}{inv.due && `. ${pk ? 'Aakhri tareekh' : 'Due'} ${date(inv.due)}`}</p></div><div><span class:list={['state', { paid: inv.status === 'paid' }]}>{inv.status === 'paid' ? L.paid : inv.status === 'review' ? L.review : L.due}</span></div></div>
+    <div class="two top-al" style="gap:24px;padding-block:26px"><div><b>{pk ? 'Kis se' : 'From'}</b><p>Flutter Lab<br>Muhammad Numan Latif<br>Multan, Pakistan<br>{s.email}</p></div><div><b>{pk ? 'Kis ke liye' : 'Bill to'}</b><p>{bill.to}<br>{bill.name !== bill.to && <>{bill.name}<br></>}{bill.place}</p></div></div>
+    <table><thead><tr><th>{pk ? 'Kaam' : 'Item'}</th><th style="text-align:right;padding-right:0">{pk ? 'Raqam' : 'Amount'}</th></tr></thead><tbody>{items.map((i: any) => <tr><td>{i.text}</td><td style="text-align:right;padding-right:0">{money(i.amount, inv.currency)}</td></tr>)}</tbody></table>
+    <p style="display:flex;justify-content:space-between;font:600 28px var(--d);padding-top:18px"><span>Total</span><span>{amount}</span></p>
+    {inv.note && !inv.note.startsWith('Bill to: ') && <p style="margin-top:20px;color:var(--mute)">{inv.note}</p>}
+    {inv.status !== 'paid' && <div id="pay" class="noprint" style="margin-top:44px">
+      <h2 style="font-size:31px">{pk ? `${amount} bhejein` : `Pay ${amount}`}</h2>
+      <div class="tabs">{methods.map((x) => <a href={`?m=${x}#pay`} aria-current={x === m ? 'true' : undefined}>{payNames[x]}</a>)}</div>
+      {ready ? <>
+        {m === 'payoneer' && (link ? <div class="stack" style="margin-bottom:20px"><p>Open our Payoneer request. It shows this amount and lets you choose how to pay. Payoneer shows any fee before you confirm.</p><a class="btn" href={link} rel="noopener">Pay with Payoneer</a></div> : <p style="margin-bottom:12px">Send the amount from your Payoneer account to this email, or ask us for a payment link.</p>)}
+        {m === 'usd_bank' && <p style="margin-bottom:12px">Pay by ACH from your bank, like a local supplier. It usually takes a few working days. Write {no} in the memo.</p>}
+        {m === 'remitly' && <p style="margin-bottom:12px">In Remitly choose Pakistan and bank deposit, then use these details. Keep the receipt.</p>}
+        <dl class="acct">{rows.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd><button type="button" class="copy" data-copy={b} data-done={pk ? 'Copy ho gaya' : 'Copied'}>Copy</button></div>)}{pk && <div><dt>Raqam</dt><dd>{amount}</dd><span /></div>}</dl>
+        <p style="margin-top:16px;color:var(--mute)">{pk ? 'Sirf isi page wala account istemal karein. Koi message aaye ke account badal gaya hai, to pehle call karein.' : 'Use only the details on this page. If a message says our account has changed, contact us before you pay.'}</p>
+      </> : <div class="stack"><p>{pk ? `${payNames[m] ?? 'Payment'} ki details hum WhatsApp par bhejenge. Button dabayein, aap ka invoice number pehle se likha hai.` : `We will send you the ${payNames[m] ?? 'payment'} details ourselves. Press the button. Your invoice number is already in the message.`}</p><a class="btn wa" href={wa}>{pk ? 'WhatsApp par details lein' : 'Get the details on WhatsApp'}</a></div>}
+      <form method="post" action="/api/receipt" enctype="multipart/form-data" style="display:grid;gap:18px;margin-top:38px;padding-top:30px;border-top:1px solid var(--line2)">
+        <h3>{pk ? 'Payment bhej di? Screenshot yahan dein' : 'Already paid? Send us the proof'}</h3>{err && <div class="form-err" role="alert">{err}</div>}{q.get('sent') && <div class="state paid" role="status">{pk ? 'Mil gaya. Hum check kar ke WhatsApp par batayenge.' : 'Received. We check it and write to you.'}</div>}
+        <input type="hidden" name="token" value={tk}><input type="hidden" name="method" value={m}>
+        <div class="f"><label for="file">{pk ? 'Screenshot ya slip' : 'Receipt'}</label><input id="file" type="file" name="file" accept="image/jpeg,image/png,image/webp,application/pdf"><small>JPG, PNG, WebP, PDF. {pk ? '5 MB tak.' : 'Up to 5 MB.'}</small></div>
+        <div class="f"><label for="ref">{pk ? 'Transaction ID (TID)' : 'Reference number'}</label><input id="ref" name="ref" maxlength="80" autocomplete="off"></div>
+        <button class="btn" style="justify-self:start">{pk ? 'Payment ka saboot bhejein' : 'Send proof of payment'}</button>
+      </form></div>}
+  </div>
+  <aside class="aside"><h2>{pk ? 'Ab kya hoga?' : 'What happens next'}</h2><ul class="ticks">{(inv.status === 'paid' ? (pk ? ['Payment mil gayi. Shukriya.', 'Kaam ki agli khabar WhatsApp par aayegi.'] : ['We have your payment. Thank you.', 'The next update comes by email or WhatsApp.']) : pk ? ['Raqam bhejein aur screenshot upload karein.', 'Hum account mein check karte hain.', 'Confirm hote hi kaam shuru.', 'Is page ka link save kar lein.'] : ['Pay with the method you like and send the receipt.', 'We check that the money has arrived.', 'You get a message, and work begins.', 'Keep this link. It is your invoice.']).map((x) => <li>{x}</li>)}</ul><button type="button" class="btn line small noprint" onclick="print()">{pk ? 'Print ya PDF' : 'Print or save as PDF'}</button></aside>
+</div></section>}
+<script>document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => (b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.copy!); b.textContent = b.dataset.done!; setTimeout(() => (b.textContent = 'Copy'), 1800); } catch {} }));</script>
+</Base>

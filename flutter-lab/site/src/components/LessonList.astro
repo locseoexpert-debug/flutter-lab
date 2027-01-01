@@ -1,0 +1,6 @@
+---
+import { clock, type Lesson } from '../lib/student';
+const { list, now } = Astro.props as { list: Lesson[]; now?: number };
+const groups: [string, Lesson[]][] = []; for (const l of list) { const g = groups.at(-1); if (g && g[0] === l.section) g[1].push(l); else groups.push([l.section, [l]]); }
+---
+{groups.map(([s, ls]) => <>{s && <h3 class="sec-name">{s}</h3>}<ul class="les">{ls.map((l) => { const part = !l.done && l.seconds > 5 && l.duration ? Math.min(98, Math.round((l.seconds / l.duration) * 100)) : 0; return <li><a href={`/student/lesson/${l.id}/`} aria-current={l.id === now ? 'true' : undefined}><i class:list={{ ok: l.done, part }} style={part ? `--p:${part}%` : undefined}></i><b>{l.title}<span class="vh">{l.done ? ', finished' : part ? `, ${part}% watched` : ''}</span></b><small>{part ? clock(l.seconds) + ' / ' + clock(l.duration) : l.minutes ? l.minutes + ' min' : l.youtube ? '' : 'Text'}</small></a></li>; })}</ul></>)}

@@ -1,0 +1,5 @@
+---
+import { reviews } from '../lib/db';
+const { market } = Astro.props as { market: 'global' | 'pk' };const r = await reviews(market);
+---
+{r.length > 0 && <section><div class="wrap"><div class="head"><h2>{market === 'pk' ? 'Customers kya kehte hain' : 'What customers say'}</h2></div><div class="two top-al">{r.map((x) => <figure style="margin:0;border-top:3px solid var(--accent);padding-top:20px"><blockquote style="margin:0;font-size:20px;line-height:1.55">{x.text}</blockquote><figcaption style="margin-top:14px;color:var(--mute)">{[x.name, x.business, x.place].filter(Boolean).join(', ')}{/^https:\/\//.test(x.link) && <> <a href={x.link} rel="noopener nofollow">See the review</a></>}</figcaption></figure>)}</div></div></section>}

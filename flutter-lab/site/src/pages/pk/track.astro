@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';import { db, hashIp, money, tooMany } from '../../lib/db';
+let msg = '', hit: any = null;
+if (Astro.request.method === 'POST') {
+  const f = await Astro.request.formData(), no = Number(String(f.get('no') ?? '').replace(/\D/g, '')) - 1000, k = String(f.get('key') ?? '').trim().toLowerCase();
+  if (await tooMany('track:' + (await hashIp(Astro.request)), 8, 900) || (no > 0 && (await tooMany('trackno:' + no, 12, 3600)))) msg = 'Bohat zyada koshish. Thori der baad dekhein.';
+  else {
+    const r: any = no > 0 && k ? await db().prepare("SELECT i.id,i.status,i.total,i.currency,i.label,c.email,c.phone FROM invoices i JOIN customers c ON c.id=i.customer_id WHERE i.id=? AND i.market='pk' AND i.status<>'draft'").bind(no).first() : null;
+    if (r && k.replace(/\D/g, '').length === 4 && r.phone.endsWith(k)) hit = r; else msg = 'Yeh number aur phone nahi mile. Dobara check karein.';
+  }
+}
+const st: Record<string, string> = { sent: 'Payment baqi hai', review: 'Payment check ho rahi hai', paid: 'Payment mil gayi', void: 'Invoice cancel hai' };
+---
+<Base market="pk" title="Payment Check Karein | Flutter Lab" description="Invoice number aur phone ke aakhri 4 digits se payment ka status dekhein."><section class="page-top"><div class="narrow"><h1>Payment ka status</h1><p class="lead" style="margin-bottom:32px">Invoice number, jaise FL-1001, aur apne WhatsApp number ke aakhri 4 digits likhein.</p>
+{hit && <div class="paper" role="status" style="margin-bottom:28px"><span class:list={['state', { paid: hit.status === 'paid' }]}>{st[hit.status]}</span><p style="font:600 28px var(--d);margin-top:14px">FL-{1000 + hit.id}, {money(hit.total, hit.currency)}</p></div>}
+<form class="form" method="post"><div class="form-err" role="alert">{msg}</div><fieldset><div class="f"><label for="no">Invoice number</label><input id="no" name="no" required maxlength="12" autocomplete="off"></div><div class="f"><label for="key">Phone ke aakhri 4 digits</label><input id="key" name="key" required inputmode="numeric" maxlength="4" autocomplete="off"></div><button class="btn" style="justify-self:start">Status dekhein</button></fieldset></form></div></section></Base>

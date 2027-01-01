@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';import Form from '../components/Form.astro';import { prices, settings } from '../lib/db';const s = await settings(), t = (await prices('global')).tok;
+---
+<Base market="global" title="Get a Quote for Your App | Flutter Lab" description="Tell us about your business app. You get a written scope, price and invoice. Pay by Payoneer, US bank transfer or Remitly." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">Tell us what you need</h1><p class="lead" style="margin-bottom:40px">Three short steps. You get an answer in writing within one working day. You pay nothing now.</p><div class="form-row"><Form market="global" form="quote" /><aside class="aside"><h2>After you send this</h2><ul class="ticks"><li>We read it ourselves and check that the fixed package fits.</li><li>You get the scope, the price and the dates in writing.</li><li>If you say yes, you get an invoice for the first part. For the business app that is {t.deposit}.</li><li>Pay with Payoneer, US bank transfer or Remitly.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>Or write on WhatsApp: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

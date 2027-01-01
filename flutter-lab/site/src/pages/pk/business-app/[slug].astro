@@ -1,0 +1,5 @@
+---
+import TradePage from '../../../components/TradePage.astro';import { pkTrades } from '../../../lib/trades';
+const s = Astro.params.slug!;if (!Object.hasOwn(pkTrades, s)) return Astro.rewrite('/404/');
+---
+<TradePage market="pk" slug={s} />

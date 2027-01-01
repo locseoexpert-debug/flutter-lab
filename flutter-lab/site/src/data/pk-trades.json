@@ -1,0 +1,1045 @@
+{
+    "restaurant-food-delivery-app": {
+        "h": "Restaurant app development in Pakistan",
+        "s": "Restaurant App Development in Pakistan: Own Ordering App",
+        "k": "restaurant app development",
+        "d": "Get your own Android and iPhone ordering app for your restaurant. Menu, deals, delivery areas and WhatsApp kitchen slips, with no fee per order.",
+        "a": "A restaurant app lets regular customers order from you directly. Flutter Lab builds one for Android and iPhone for {app}, once, in 7 to 10 days. It has your menu, deals, add-ons and delivery areas, and each order reaches the kitchen as a clear WhatsApp slip. You test it on your phone before you pay the balance.",
+        "u": "Apni restaurant app se aap ke purane customers seedha aap ko order karte hain. Flutter Lab {app} mein, sirf ek dafa, 7 se 10 din mein Android aur iPhone app bana deta hai. Menu, deals aur delivery area sab shamil hain. Baqi payment app apne phone par check karne ke baad dein.",
+        "why": [
+            "Delivery platforms are good at one job: showing you to people who have never heard of you. They are an expensive way to serve someone who already orders every Friday. Your own app is for that second group.",
+            "So the plan that works is not to leave the platforms on day one. Put a small card in every bag, give a reason to order direct next time, and count how many repeat orders move across each month."
+        ],
+        "screens": [
+            [
+                "Menu with choices",
+                "Size, crust, spice level and extras on one screen, so the kitchen gets a complete order and nobody has to call back."
+            ],
+            [
+                "Deals first",
+                "Family boxes and lunch offers sit at the top, because most hungry people do not scroll."
+            ],
+            [
+                "Delivery area check",
+                "The customer picks an area or branch before choosing food. Orders you cannot deliver never arrive."
+            ],
+            [
+                "Kitchen slip",
+                "One WhatsApp message with items, notes, address and phone number, in the same layout every time."
+            ],
+            [
+                "Price panel",
+                "Change a price or hide a sold-out dish from your phone in the middle of service."
+            ]
+        ],
+        "prep": [
+            "Menu with prices, sizes and extras",
+            "Photos of your 20 best sellers. Phone photos in daylight are fine",
+            "Delivery areas, fees and minimum order",
+            "Opening hours for each branch"
+        ],
+        "not": "If most of your orders come from people passing by, or you serve fewer than about ten delivery orders a day, start with a simple website and a WhatsApp button. An app pays off when the same people come back.",
+        "drop": [
+            0
+        ],
+        "after": "Plan for the store accounts and for someone to update the menu. Riders stay yours. Live rider tracking on a map is a separate job and is quoted before any work begins.",
+        "q": [
+            [
+                "Should I leave Foodpanda when my app is ready?",
+                "No. Keep it for new customers and use your own app for people who already know you. Compare the two each month before you change anything."
+            ],
+            [
+                "How do I get customers to install the app?",
+                "Put a QR card in every order, offer something small on the first direct order, and show the code on the counter and on your social pages."
+            ]
+        ]
+    },
+    "grocery-karyana-mart-app": {
+        "h": "Grocery store app development in Pakistan",
+        "s": "Grocery Store App Development in Pakistan | Karyana",
+        "k": "grocery store app development",
+        "d": "A grocery app for your mart or karyana store: pack sizes, monthly rashan reorder, delivery slots and quick price changes. One price, no commission.",
+        "a": "A grocery app turns the monthly shopping list into a saved basket. Flutter Lab builds it for Android and iPhone for {app}, once. Shoppers choose pack sizes, book a delivery slot and repeat last month’s rashan in a few taps. You change prices and mark items out of stock yourself.",
+        "u": "Grocery app mein mahine ka rashan save rehta hai aur dobara order chand taps mein ho jata hai. Flutter Lab {app} mein, ek dafa, Android aur iPhone app banata hai. Rate aur stock aap khud badal sakte hain.",
+        "why": [
+            "Grocery orders are long, boring and nearly the same every month. That is exactly why they suit an app. A phone order for thirty items takes a member of staff ten minutes and still ends with the wrong size of cooking oil.",
+            "The hard part is not the app. It is keeping prices right when they move every week. We set up the panel so one person can update the fast-moving items in one sitting."
+        ],
+        "screens": [
+            [
+                "Pack sizes on one card",
+                "250 g, 1 kg and 5 kg of the same rice, each with its own price."
+            ],
+            [
+                "Repeat last order",
+                "The whole monthly basket comes back, ready to edit."
+            ],
+            [
+                "Delivery slots",
+                "Morning or evening, with a limit, so riders are not overloaded at six o’clock."
+            ],
+            [
+                "Stock switch",
+                "One tap hides sugar when it runs out. No apology calls."
+            ],
+            [
+                "Order slip with map pin",
+                "The packer sees the list, the rider sees the address."
+            ]
+        ],
+        "prep": [
+            "A price list in Excel or a clear photo of it",
+            "Your 200 most sold items to start. Add the rest later",
+            "Delivery areas and the minimum order",
+            "What to do when an item is missing: call, replace or skip"
+        ],
+        "not": "If your prices are not written down anywhere, do that first. A shop that sells mainly on credit to people in the same street may also gain more from a clear khata than from an app.",
+        "after": "Expect about an hour a week for prices and stock in the first two months. It becomes quicker when the list settles.",
+        "q": [
+            [
+                "Do I need all my products in the app on the first day?",
+                "No. Start with the 200 items that sell most. It is faster to launch, and shoppers find things more easily in a short list."
+            ],
+            [
+                "Can the app show different prices for wholesale buyers?",
+                "Yes, but tell us before we begin. Separate price groups change how the panel is built, so we include it in the written quote."
+            ]
+        ]
+    },
+    "pharmacy-medicine-delivery-app": {
+        "h": "Pharmacy app development in Pakistan",
+        "s": "Pharmacy App Development in Pakistan | Medicine Delivery",
+        "k": "pharmacy app development",
+        "d": "A pharmacy app with prescription photo upload, search by brand or salt, and monthly refill reminders. Built for Android and iPhone at one fixed price.",
+        "a": "A pharmacy app lets a patient send a photo of the prescription and get medicines at home. Flutter Lab builds it for Android and iPhone for {app}, once. Patients search by brand or salt and get a monthly refill reminder. Your pharmacist checks every order before it leaves the shop.",
+        "u": "Pharmacy app mein mareez apni doctor ki parchi ki photo bhejta hai aur dawai ghar mangwata hai. Flutter Lab {app} mein, ek dafa, app banata hai. Har order pehle aap ka pharmacist check karta hai.",
+        "why": [
+            "People who take the same medicine every month are the steady part of a pharmacy’s income, and they are also the easiest to lose. They go wherever the refill is least trouble.",
+            "An app keeps that customer with a reminder a few days before the strip runs out. It should not replace the pharmacist. Medicines that need a prescription stay on hold until your staff have seen it."
+        ],
+        "screens": [
+            [
+                "Prescription photo",
+                "Camera or gallery, with a note field for the patient."
+            ],
+            [
+                "Search by brand or salt",
+                "Finds the product when the customer remembers only one of the names."
+            ],
+            [
+                "Refill reminder",
+                "Set once, sent monthly, stopped by the patient at any time."
+            ],
+            [
+                "Pharmacist check",
+                "Orders wait in the panel until a person approves them."
+            ],
+            [
+                "Urgent or standard",
+                "Two delivery choices with two prices, clear before checkout."
+            ]
+        ],
+        "prep": [
+            "Your drug sale licence details, which the app stores may ask for",
+            "A product list with brand, salt, strength and price",
+            "Rules for items you will not deliver",
+            "The name of the person who approves prescriptions"
+        ],
+        "not": "If you cannot spare a trained person to check online orders during opening hours, wait. An unchecked medicine order is a safety risk, not a sale.",
+        "after": "Health information needs care. Collect only what an order needs, and limit who can open prescription photos. Stores also review health apps more strictly, so allow extra time for approval.",
+        "q": [
+            [
+                "Can the app sell prescription medicine without a prescription?",
+                "No. We build a hold step so your pharmacist sees the prescription first. The rules for sale and delivery in your area always come first."
+            ],
+            [
+                "Who can see the prescription photos?",
+                "Only the staff accounts you choose. We advise deleting photos you no longer need, and we set that up with you."
+            ]
+        ]
+    },
+    "clinic-doctor-appointment-app": {
+        "h": "Clinic and doctor appointment app in Pakistan",
+        "s": "Clinic Appointment App Development in Pakistan",
+        "k": "clinic appointment app",
+        "d": "A clinic app for appointments, OPD tokens, reminders and lab reports. Your own patients, your own brand, on Android and iPhone at one fixed price.",
+        "a": "A clinic app lets patients book a time or token without calling. Flutter Lab builds it for Android and iPhone for {app}, once. It shows doctors and OPD hours, sends reminders and can share lab reports. Patients see only your clinic, not other doctors.",
+        "u": "Clinic app se mareez call kiye baghair time ya token le sakta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Doctor ki timing, reminder aur lab report sab ek jagah.",
+        "why": [
+            "The front desk of a busy clinic answers one question all day: is the doctor in, and when is my turn? Every one of those calls is made because the answer is not written anywhere the patient can see.",
+            "Directories help new patients find you. Your own app is for people already under your care, who need the next visit, the report and a reminder."
+        ],
+        "screens": [
+            [
+                "Doctors and hours",
+                "Speciality, days, fee and the next free slot."
+            ],
+            [
+                "Slot or token",
+                "Use exact times, token numbers, or both on different days."
+            ],
+            [
+                "Reminder",
+                "A message before the visit, with a button to cancel so another patient can take the place."
+            ],
+            [
+                "Lab menu",
+                "Tests, preparation notes and a request for home sampling."
+            ],
+            [
+                "Report view",
+                "The patient opens a PDF after signing in."
+            ]
+        ],
+        "prep": [
+            "Doctors’ names, qualifications and registration numbers",
+            "OPD days, hours, fees and holidays",
+            "How many patients can book each hour",
+            "What the desk does with a late patient"
+        ],
+        "not": "If your doctors do not keep fixed hours, an appointment app will annoy patients more than the queue does. Fix the timetable first, then put it on a phone.",
+        "after": "Patient information is private. Give each staff member a separate login and remove it when they leave. The app is for booking and reports. It does not give medical advice.",
+        "q": [
+            [
+                "Can patients cancel or move an appointment?",
+                "Yes. You choose how late they may do it. A free slot returns to the list at once."
+            ],
+            [
+                "Can one app cover two branches?",
+                "Yes. The patient picks a branch first and sees only the doctors who sit there on that day."
+            ]
+        ]
+    },
+    "clothing-fashion-ecommerce-app": {
+        "h": "Clothing brand app development in Pakistan",
+        "s": "Clothing Brand App Development in Pakistan",
+        "k": "clothing brand app development",
+        "d": "A shopping app for your clothing brand: sizes, colours, stitched or unstitched, lookbooks and order checks before dispatch. One price, no commission.",
+        "a": "A clothing app gives your brand its own shop on the customer’s phone. Flutter Lab builds it for Android and iPhone for {app}, once. It shows lookbooks, sizes and colours, stitched or unstitched, and asks the buyer to confirm a cash order before you pack it.",
+        "u": "Clothing app aap ke brand ki apni dukaan hai, customer ke phone par. Flutter Lab {app} mein, ek dafa, app banata hai. Size, colour, stitched ya unstitched sab options. COD order pack karne se pehle confirm hota hai.",
+        "why": [
+            "Clothes are returned for two reasons: the size was wrong or the colour looked different. Both are content problems, so the product screen matters more than any other part of the app.",
+            "The second cost is parcels that nobody accepts. A short confirmation step before dispatch will not stop all of them, but it removes orders placed by mistake or for fun."
+        ],
+        "screens": [
+            [
+                "Lookbook",
+                "Large photos, new arrivals first, with a tap through to each piece."
+            ],
+            [
+                "Size with real numbers",
+                "Chest and length in inches beside S, M and L."
+            ],
+            [
+                "Stitched or unstitched",
+                "Each with its own price and delivery time."
+            ],
+            [
+                "Wishlist",
+                "Tells you what people want before you cut more fabric."
+            ],
+            [
+                "Order check",
+                "The buyer confirms by message. Your team packs only confirmed orders."
+            ]
+        ],
+        "prep": [
+            "Photos in daylight, front, back and fabric close-up",
+            "A size chart measured from your own stock",
+            "Your exchange rule in two sentences",
+            "Delivery charges by city"
+        ],
+        "not": "If you sell fewer than about 50 pieces a month, keep selling on social media and put the money into photos. An app is for a brand with buyers who return each season.",
+        "after": "The app needs new photos with every drop. Plan one person to load a collection and one message to announce it. More messages than that and people switch them off.",
+        "q": [
+            [
+                "Can I keep my online store and add the app?",
+                "Yes. Tell us which system you use. Connecting stock between the two is extra work, so we check it and quote it first."
+            ],
+            [
+                "Can customers pay before delivery?",
+                "Yes. You can offer both, and give a small benefit for paying first. It also lowers the number of refused parcels."
+            ]
+        ]
+    },
+    "bakery-sweets-cake-order-app": {
+        "h": "Bakery and custom cake app in Pakistan",
+        "s": "Bakery App Development in Pakistan | Cake Orders",
+        "k": "bakery app development",
+        "d": "A bakery app for custom cakes, mithai and daily items: weight, flavour, message on the cake, date and advance payment. One price, no commission.",
+        "a": "A bakery app takes a cake order with every detail in writing. Flutter Lab builds it for Android and iPhone for {app}, once. The customer picks weight, flavour, message, date and time. You can ask for an advance on custom cakes and still allow cash on delivery for bread and mithai.",
+        "u": "Bakery app mein cake ka order poori detail ke sath aata hai: wazan, flavour, naam aur date. Flutter Lab {app} mein, ek dafa, app banata hai. Custom cake par advance bhi le sakte hain.",
+        "why": [
+            "Most bakery mistakes are made on the phone: a name spelled wrong, a date heard wrong, a flavour that changed. A cake cannot be corrected at the door.",
+            "When the customer types the message and chooses the date, the order becomes its own proof. It also lets you close a day when the oven is full, long before Eid or a wedding weekend."
+        ],
+        "screens": [
+            [
+                "Cake builder",
+                "Weight, flavour, shape and the exact words for the top."
+            ],
+            [
+                "Date with limits",
+                "You set how many custom cakes a day. The date closes by itself."
+            ],
+            [
+                "Photo reference",
+                "The customer adds a picture of the design they like."
+            ],
+            [
+                "Daily counter",
+                "Bread, biscuits and mithai by weight for same-day orders."
+            ],
+            [
+                "Advance step",
+                "Custom orders wait until the advance is seen."
+            ]
+        ],
+        "prep": [
+            "Price for each pound, by flavour",
+            "Photos of cakes you really made",
+            "Hours of notice you need for a custom cake",
+            "Your rule for changes and cancellations"
+        ],
+        "not": "If you make fewer than five custom cakes a week, a simple order form on a web page will do the job.",
+        "after": "Festival weeks bring most of the year’s orders. Load the gift boxes and closing dates two weeks before.",
+        "q": [
+            [
+                "Can I stop orders when the kitchen is full?",
+                "Yes. Set a daily limit for custom cakes. When it is reached the date is no longer offered."
+            ],
+            [
+                "What if a customer wants a design I cannot copy?",
+                "Orders with a photo wait for your approval. You can suggest a change or refuse before any money is due."
+            ]
+        ]
+    },
+    "real-estate-property-app": {
+        "h": "Real estate app development in Pakistan",
+        "s": "Real Estate App Development in Pakistan for Agencies",
+        "k": "real estate app development",
+        "d": "A property app for your agency: marla and kanal filters, society and phase, payment plans and visit booking. Only your listings, at one fixed price.",
+        "a": "A property app shows only your agency’s listings. Flutter Lab builds it for Android and iPhone for {app}, once. Buyers filter by area, size and price, read the payment plan and ask for a visit. Every enquiry comes to you, not to ten other dealers.",
+        "u": "Property app mein sirf aap ki listings hoti hain. Flutter Lab {app} mein, ek dafa, app banata hai. Marla, kanal, society aur price se search, aur visit ki request seedha aap ko milti hai.",
+        "why": [
+            "Portals bring strangers. Your own app keeps serious buyers, especially families abroad who follow a project for a year before they decide. They want one place with your current stock and nothing else.",
+            "Trust is the product here. A listing with the file status, the exact block and an honest photo beats a longer list of plots that were sold last month."
+        ],
+        "screens": [
+            [
+                "Local sizes",
+                "Marla, kanal and square feet, with no conversion by the buyer."
+            ],
+            [
+                "Society and phase",
+                "Filters that follow how people actually speak about a location."
+            ],
+            [
+                "Payment plan",
+                "Down payment, instalments and dates in one table."
+            ],
+            [
+                "Visit request",
+                "Day, time and pick-up point, sent to the right agent."
+            ],
+            [
+                "Sold switch",
+                "One tap removes a listing everywhere."
+            ]
+        ],
+        "prep": [
+            "Listings with block, size, price and file status",
+            "Your own photos, not pictures from a portal",
+            "Written permission from owners to advertise",
+            "Approval details for any housing project you show"
+        ],
+        "not": "If you have fewer than about 15 live listings, or they change owner every week, a portal page is cheaper and does the same work.",
+        "after": "Old listings do the most damage. Decide who removes sold property, and do it on the same day.",
+        "q": [
+            [
+                "Can several agents use one app?",
+                "Yes. Each agent can have a login, and an enquiry goes to the person who owns the listing."
+            ],
+            [
+                "Should I show whether a society is approved?",
+                "Yes. Show only what you can prove with a document. It protects you and helps a careful buyer trust you."
+            ]
+        ]
+    },
+    "salon-beauty-booking-app": {
+        "h": "Salon booking app development in Pakistan",
+        "s": "Salon Booking App Development in Pakistan",
+        "k": "salon booking app",
+        "d": "A booking app for salons and beauty parlours: services, stylists, time slots, bridal packages and advance payment. Your brand, one fixed price.",
+        "a": "A salon app lets clients pick a service, a stylist and a time by themselves. Flutter Lab builds it for Android and iPhone for {app}, once. It shows your rate card and bridal packages, takes an advance for big bookings and reminds the client before the visit.",
+        "u": "Salon app mein client khud service, stylist aur time chunta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Rate card, bridal package aur advance booking sab shamil.",
+        "why": [
+            "A stylist cannot answer messages with her hands in someone’s hair, so price questions wait and the client books elsewhere. A rate card and a live calendar answer the two questions people really ask.",
+            "Missed visits are the other loss. A reminder helps. An advance on bridal and long services helps more, because the person has made a decision."
+        ],
+        "screens": [
+            [
+                "Rate card",
+                "Hair, skin, bridal and groom, with time needed for each."
+            ],
+            [
+                "Choose a stylist",
+                "Clients follow people, not chairs. Show who works on which day."
+            ],
+            [
+                "Slots that fit the service",
+                "A bridal booking takes a morning. A trim takes half an hour."
+            ],
+            [
+                "At the salon or at home",
+                "Two prices, and home visits only in areas you serve."
+            ],
+            [
+                "Advance and reminder",
+                "Paid before big bookings, reminded the day before."
+            ]
+        ],
+        "prep": [
+            "Services with price and minutes",
+            "Working days for each stylist",
+            "Photos of your own work, with the client’s permission",
+            "Your rule for late and missed visits"
+        ],
+        "not": "If one person does all the work and is fully booked, an app will not add income. Raise prices first.",
+        "after": "Keep the calendar true. If walk-ins are not entered, the app will offer a slot that is already taken.",
+        "q": [
+            [
+                "Can I hide photos of clients?",
+                "Yes. Show only photos with clear permission, or show the work without faces. Many ladies’ salons choose this."
+            ],
+            [
+                "Can I block prayer times and lunch?",
+                "Yes. Block any time each day or once. Clients see only what is free."
+            ]
+        ]
+    },
+    "school-academy-management-app": {
+        "h": "School app development in Pakistan",
+        "s": "School App Development in Pakistan for Parents",
+        "k": "school app development",
+        "d": "A parent app for schools and academies: homework diary, date sheets, results, fee status and notices. One price, not a monthly fee for each student.",
+        "a": "A school app gives parents one place for homework, date sheets, results and fees. Flutter Lab builds it for Android and iPhone for {app}, once. The price does not rise with the number of students. Teachers post by class, so parents see only what concerns their child.",
+        "u": "School app mein homework, datesheet, result aur fees sab ek jagah. Flutter Lab {app} mein, ek dafa, app banata hai. Bachon ki tadaad barhne se qeemat nahi barhti.",
+        "why": [
+            "Class groups on chat apps mix homework with greetings, and they show every parent’s number to every other parent. Important notices get lost by the evening.",
+            "A school app is a notice board with a door. It is quieter, it keeps numbers private and it leaves a record of what was sent and when."
+        ],
+        "screens": [
+            [
+                "Diary by class",
+                "Homework and timetable for one section, by date."
+            ],
+            [
+                "Notices",
+                "Holiday, trip or exam, with a phone alert."
+            ],
+            [
+                "Fee status",
+                "Paid or due, with the challan and a place for the receipt."
+            ],
+            [
+                "Results",
+                "Opened only by the parents of that child."
+            ],
+            [
+                "Admissions",
+                "A short form for new families, sent to the office."
+            ]
+        ],
+        "prep": [
+            "Class and section list",
+            "Parents’ names and numbers, checked this term",
+            "The name of the person who may send a notice to the whole school",
+            "Your fee dates"
+        ],
+        "not": "If you need payroll, full accounts and exam software, you need a school management system. This app talks to parents. It does not run the office.",
+        "after": "Children’s information needs the strictest care. Remove families who leave, and give each teacher a personal login.",
+        "q": [
+            [
+                "Does it work for parents with more than one child?",
+                "Yes. One login shows each child on a separate tab."
+            ],
+            [
+                "Can parents reply to a notice?",
+                "You choose. Most schools allow a message to the office and not to the teacher’s private number."
+            ]
+        ]
+    },
+    "wholesale-b2b-distribution-app": {
+        "h": "Wholesale order booking app in Pakistan",
+        "s": "Wholesale Order Booking App in Pakistan | Distributors",
+        "k": "wholesale order booking app",
+        "d": "An order booking app for wholesalers and distributors: carton prices, minimum quantity, salesman mode and godown slips. One price, no monthly rent.",
+        "a": "A wholesale app lets shopkeepers and salesmen book orders by carton, peti or dozen. Flutter Lab builds it for Android and iPhone for {app}, once. It holds the current rate, checks the minimum quantity and sends a packing slip to the godown.",
+        "u": "Wholesale app mein dukaandar ya salesman carton, peti ya dozen mein order likhta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Rate aur slip dono saaf.",
+        "why": [
+            "A voice note that says “send the usual, plus two more” costs money twice: once in the godown and once in the argument. Written orders end that.",
+            "The gain is biggest for salesmen on a route. They book in the shop, the godown packs the same evening, and nobody copies figures from a diary at night."
+        ],
+        "screens": [
+            [
+                "Trade units",
+                "Piece, dozen, carton or peti, with the price for each."
+            ],
+            [
+                "Minimum order",
+                "Checked before the order can be sent."
+            ],
+            [
+                "Salesman mode",
+                "Pick the shop, repeat its last order, change what is different."
+            ],
+            [
+                "Rate update",
+                "One change in the panel reaches every buyer."
+            ],
+            [
+                "Packing slip",
+                "Item, unit and quantity in the order your shelves are arranged."
+            ]
+        ],
+        "prep": [
+            "Item list with units per carton",
+            "Customer list with area and salesman",
+            "Price groups, if different buyers get different rates",
+            "Who may see stock levels"
+        ],
+        "not": "If ten shops buy most of your stock, a shared sheet and a weekly call may be enough.",
+        "after": "Credit limits and ledgers can be added, but they touch your accounts. We quote that part after seeing how you keep them now.",
+        "q": [
+            [
+                "Will buyers see each other’s rates?",
+                "No. Each buyer sees the price group you put them in."
+            ],
+            [
+                "Does it work with weak internet?",
+                "A salesman can prepare an order and send it when the signal returns. Tell us your areas so we can test that case."
+            ]
+        ]
+    },
+    "courier-rider-gps-app": {
+        "h": "Courier and delivery app development in Pakistan",
+        "s": "Courier App Development in Pakistan | Same-City Parcels",
+        "k": "courier app development",
+        "d": "An app for same-city couriers: pickup booking, COD records, parcel status and proof of delivery. Live rider maps are quoted separately and clearly.",
+        "a": "A courier app records each parcel from pickup to proof of delivery. Flutter Lab builds booking, status and cash records for Android and iPhone for {app}, once. A live map of many riders is a bigger job. It gets its own written quote before you decide.",
+        "u": "Courier app mein har parcel ka record hota hai: pickup, status, COD aur delivery ka saboot. Flutter Lab {app} mein, ek dafa, app banata hai. Live rider map ka quote alag hota hai.",
+        "why": [
+            "A small courier lives on two numbers: parcels delivered on the first attempt, and cash that matches in the evening. Paper slips make both hard to check.",
+            "You do not need a moving map to fix this. Clear status, a receiver name, a photo and a cash total for each rider solve most disputes."
+        ],
+        "screens": [
+            [
+                "Pickup booking",
+                "Two addresses, parcel type and who pays."
+            ],
+            [
+                "Status steps",
+                "Collected, out, delivered, rescheduled or returned, with the time."
+            ],
+            [
+                "Cash record",
+                "What each rider collected and handed in today."
+            ],
+            [
+                "Proof",
+                "Photo and receiver name on every delivery."
+            ],
+            [
+                "Sender view",
+                "The shop checks its own parcels and stops calling you."
+            ]
+        ],
+        "prep": [
+            "Areas and rates",
+            "Rider names and phones",
+            "How often you pay senders their cash",
+            "Rules for a failed delivery"
+        ],
+        "not": "If you move fewer than about 20 parcels a day, a shared sheet is still quicker. For food riders of one restaurant, see the restaurant app.",
+        "after": "If you add live location later, tell riders what is recorded and only track them during work hours.",
+        "q": [
+            [
+                "Can shops book many parcels at once?",
+                "Yes, from a file. Include it in your first message, because it changes the quote."
+            ],
+            [
+                "Can the customer see where the rider is?",
+                "The standard app shows status steps. A live map needs background location, extra store checks and a separate quote."
+            ]
+        ]
+    },
+    "car-rental-booking-app": {
+        "h": "Rent a car app development in Pakistan",
+        "s": "Rent a Car App Development in Pakistan",
+        "k": "rent a car app",
+        "d": "A booking app for rent-a-car businesses: daily rates, with or without driver, airport and wedding packages, and advance booking. One fixed price.",
+        "a": "A rent-a-car app shows your cars, daily rates and free dates. Flutter Lab builds it for Android and iPhone for {app}, once. Customers choose with or without a driver, pick a package and send an advance. You approve each booking before the car is held.",
+        "u": "Rent a car app mein gaariyan, daily rate aur khaali dates nazar aati hain. Flutter Lab {app} mein, ek dafa, app banata hai. Driver ke sath ya baghair, aur booking aap khud approve karte hain.",
+        "why": [
+            "Price is the first question and the hardest one to answer in a message, because it depends on city, days, driver and fuel. An app asks those four things in order and shows a figure with no surprises.",
+            "It also shows which dates are gone. In wedding season that alone saves a great deal of calling."
+        ],
+        "screens": [
+            [
+                "Car cards",
+                "Model, seats, bags and air conditioning, with your own photos."
+            ],
+            [
+                "Driver or self-drive",
+                "Rates and rules change with the choice."
+            ],
+            [
+                "Packages",
+                "Airport, one way, wedding and northern areas."
+            ],
+            [
+                "Papers",
+                "Licence and ID photo, asked for only when self-drive is chosen."
+            ],
+            [
+                "Hold with an advance",
+                "Dates are locked after you approve."
+            ]
+        ],
+        "prep": [
+            "Cars with photos and plate numbers for your own records",
+            "Rates by day and by trip",
+            "What is included: fuel, tolls, driver’s stay",
+            "Deposit and damage rules"
+        ],
+        "not": "With one or two cars, a listing and a calendar on your phone are enough.",
+        "after": "ID photos are sensitive. Delete them when the rental closes, and never send them in a group chat.",
+        "q": [
+            [
+                "Can I refuse a booking?",
+                "Yes. Every request waits for your approval, and an advance is asked for only after that."
+            ],
+            [
+                "Can prices rise in wedding season?",
+                "Yes. Set dates with their own rate. The customer sees the final price before sending a request."
+            ]
+        ]
+    },
+    "electronics-mobile-shop-app": {
+        "h": "Mobile and electronics shop app in Pakistan",
+        "s": "Mobile Shop App Development in Pakistan | Electronics",
+        "k": "mobile shop app",
+        "d": "A shop app for mobiles, laptops and electronics: PTA status, condition, storage options, warranty and instalment tables. One price, no commission.",
+        "a": "A mobile shop app answers the questions buyers ask first: PTA status, condition, storage, warranty and price. Flutter Lab builds it for Android and iPhone for {app}, once. You can show box-packed and used phones side by side and explain instalments clearly.",
+        "u": "Mobile shop app mein PTA status, condition, storage aur warranty saaf likhi hoti hai. Flutter Lab {app} mein, ek dafa, app banata hai. Qist ka hisaab bhi nazar aata hai.",
+        "why": [
+            "Someone buying a phone compares five shops in ten minutes. The shop that writes the PTA status, battery health and warranty in plain words gets the visit. The one that writes “DM for price” does not.",
+            "Used stock is where an app helps most. Each phone is different, so each needs its own card and photos."
+        ],
+        "screens": [
+            [
+                "Condition and PTA",
+                "Shown on the card, not hidden in the description."
+            ],
+            [
+                "Storage and colour",
+                "The price changes as the buyer chooses."
+            ],
+            [
+                "Instalment table",
+                "Advance, months and total paid, so the real cost is clear."
+            ],
+            [
+                "Warranty",
+                "Who gives it, for how long, and what it does not cover."
+            ],
+            [
+                "New stock alert",
+                "Buyers follow a model and hear when it arrives."
+            ]
+        ],
+        "prep": [
+            "Stock list with model, storage and condition",
+            "Real photos of used items",
+            "Warranty rules by brand",
+            "Instalment terms with the full total"
+        ],
+        "not": "If your stock turns over in a day and prices change hourly, a daily status post may be faster than updating an app.",
+        "after": "Mark sold phones at once. A buyer who travels for a phone that is gone does not return.",
+        "q": [
+            [
+                "Can a customer reserve a phone?",
+                "Yes, with an advance and a time limit. After that it goes back on sale."
+            ],
+            [
+                "Can customers offer a phone in exchange?",
+                "Yes. They send the model, condition and photos, and you reply with an offer. The final price depends on seeing it."
+            ]
+        ]
+    },
+    "dairy-milk-meat-delivery-app": {
+        "h": "Milk and meat delivery app in Pakistan",
+        "s": "Milk Delivery App Development in Pakistan | Meat Shops",
+        "k": "milk delivery app",
+        "d": "An app for milk, dairy and meat delivery: daily schedule, pause for a trip, cut styles and a monthly bill everyone agrees on. One fixed price.",
+        "a": "A milk delivery app keeps each home’s daily schedule and monthly bill. Flutter Lab builds it for Android and iPhone for {app}, once. A family changes litres, pauses for a trip or picks a meat cut without calling. You get one list each morning.",
+        "u": "Milk app mein har ghar ka roz ka doodh aur mahine ka bill likha rehta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Chutti ho to customer khud delivery rok sakta hai.",
+        "why": [
+            "Milk is not an order. It is a habit with exceptions, and the exceptions cause the arguments: the day they were away, the extra litre for guests. When both sides can see the same calendar, the bill is not a debate.",
+            "Meat is the opposite. Each order is different, and the cut decides whether the customer is happy."
+        ],
+        "screens": [
+            [
+                "Daily, alternate or weekend",
+                "Set once, then changed only when life changes."
+            ],
+            [
+                "Pause",
+                "From one date to another, before your cut-off time."
+            ],
+            [
+                "Cut styles",
+                "Karahi, qorma, mince or boneless, with weight."
+            ],
+            [
+                "Morning list",
+                "Homes in route order, with litres for each."
+            ],
+            [
+                "Monthly bill",
+                "Every day listed, with the total and what was paid."
+            ]
+        ],
+        "prep": [
+            "Customer list by street",
+            "Rates for each product",
+            "Your cut-off time for changes",
+            "How you handle empty bottles, if you use them"
+        ],
+        "not": "For fewer than about 30 homes, a notebook works. The app starts to save time when two people deliver.",
+        "after": "Say where the milk or meat comes from and when it was packed. Make only claims you can show papers for.",
+        "q": [
+            [
+                "Can a customer change tomorrow’s milk late at night?",
+                "Only before the cut-off you set. After that the app shows the next day they can change."
+            ],
+            [
+                "Can I sell eggs and yogurt too?",
+                "Yes. Add them as one-time items or as part of the daily delivery."
+            ]
+        ]
+    },
+    "travel-hajj-umrah-agency-app": {
+        "h": "Umrah and travel agency app in Pakistan",
+        "s": "Umrah Travel Agency App Development in Pakistan",
+        "k": "umrah travel agency app",
+        "d": "An app for Umrah and tour agencies: compare packages, hotel distance, document checklist and family quotes. Prices you can update the same day.",
+        "a": "A travel agency app keeps packages, dates and prices current in one place. Flutter Lab builds it for Android and iPhone for {app}, once. Families compare hotels and walking distance, see which documents are needed and ask for a quote for their group.",
+        "u": "Umrah app mein package, hotel ka faasla, documents aur rate sab taza rehte hain. Flutter Lab {app} mein, ek dafa, app banata hai. Family apne hisaab se quote mangwa sakti hai.",
+        "why": [
+            "A package sent as a PDF lives for ever. Months later someone forwards it and asks for the old price. An app has one version, and it is today’s.",
+            "Families also need time. The elder son compares, the parents decide, a brother abroad pays. One link they can all open is worth more than another phone call."
+        ],
+        "screens": [
+            [
+                "Side by side",
+                "Two packages in two columns: hotel, nights, flight, transport."
+            ],
+            [
+                "Distance in plain words",
+                "Metres and minutes on foot, not “near”."
+            ],
+            [
+                "Document list",
+                "What each traveller needs, with a tick when it is ready."
+            ],
+            [
+                "Family quote",
+                "Number of people and room sharing, sent to your desk."
+            ],
+            [
+                "Group news",
+                "Departure changes to one group only."
+            ]
+        ],
+        "prep": [
+            "Your licence or registration details",
+            "Packages with real hotel names",
+            "What is not included, in writing",
+            "Your refund and change rules"
+        ],
+        "not": "If you resell another agency’s packages and cannot confirm seats, do not publish prices in an app.",
+        "after": "Visa and health rules change. Link to the official source and date each update, so nobody travels on old advice.",
+        "q": [
+            [
+                "Can people pay the full package in the app?",
+                "We suggest a booking request first, then payment to your registered business account after you confirm the seats."
+            ],
+            [
+                "Can relatives abroad use it?",
+                "Yes. The app can be published in other countries, and the family can share one request number."
+            ]
+        ]
+    },
+    "gym-fitness-club-app": {
+        "h": "Gym app development in Pakistan",
+        "s": "Gym App Development in Pakistan | Members and Classes",
+        "k": "gym app development",
+        "d": "A member app for gyms and sports clubs: class times, court booking, renewals and trainer slots. Your brand and one price, not a monthly rent.",
+        "a": "A gym app helps members book classes, renew on time and stay. Flutter Lab builds it for Android and iPhone for {app}, once. It covers memberships, trainer and court slots, and reminders before a plan ends. There is no monthly software rent to us.",
+        "u": "Gym app mein members class book karte hain aur waqt par renewal karte hain. Flutter Lab {app} mein, ek dafa, app banata hai. Trainer aur court ki booking bhi shamil.",
+        "why": [
+            "Gyms do not lose members in one day. They lose them after three quiet weeks that nobody noticed. A list of people who stopped coming is more useful than any new-member offer.",
+            "Courts and small classes have a different problem: empty hours. When members can see a free court at four, some of them will take it."
+        ],
+        "screens": [
+            [
+                "Plans",
+                "Monthly, quarterly and couple, with the end date in view."
+            ],
+            [
+                "Timetable",
+                "Classes with places left, and a waiting list."
+            ],
+            [
+                "Trainer and court slots",
+                "Booked in turn, with your own cancellation limit."
+            ],
+            [
+                "Renewal reminder",
+                "A week before, and once on the last day."
+            ],
+            [
+                "Training notes",
+                "Plans that your own trainer writes for a member."
+            ]
+        ],
+        "prep": [
+            "Plans and prices",
+            "Class list with trainer and limit",
+            "Opening hours, with ladies’ hours if you have them",
+            "Rules for freezing a membership"
+        ],
+        "not": "If members pay cash at the desk and never book anything, a renewal message list is enough for now.",
+        "after": "Door machines and card readers differ. If you want the app to open a gate, send us the model before we quote.",
+        "q": [
+            [
+                "Can members freeze a plan?",
+                "Yes, by your rule: how many days and how often. The end date moves by itself."
+            ],
+            [
+                "Can ladies’ hours have a separate timetable?",
+                "Yes. Each timetable can have its own staff, hours and messages."
+            ]
+        ]
+    },
+    "home-services-handyman-app": {
+        "h": "Home services app development in Pakistan",
+        "s": "Home Services App Development in Pakistan | AC Repair",
+        "k": "home services app development",
+        "d": "An app for AC repair, electricians, plumbers and cleaners: rate card, photo of the problem, time window and repeat service reminders. One fixed price.",
+        "a": "A home services app books a visit with a photo of the problem and a time window. Flutter Lab builds it for Android and iPhone for {app}, once. Customers see your rate card before you arrive, so there is less bargaining at the door.",
+        "u": "Home service app mein customer masle ki photo aur time bhejta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Rate pehle se nazar aata hai, is liye darwaze par behas kam.",
+        "why": [
+            "Half of a wasted visit is a missing part. A clear photo sent the night before tells your technician what to carry.",
+            "The other half of the profit is the second visit. An air conditioner needs service every year, and almost nobody remembers. The business that reminds them gets the job."
+        ],
+        "screens": [
+            [
+                "Rate card",
+                "Visit fee, common jobs and what is extra."
+            ],
+            [
+                "Photo first",
+                "Up to a few pictures and a line of text."
+            ],
+            [
+                "Urgent or planned",
+                "Two windows with two prices."
+            ],
+            [
+                "Job history",
+                "What was done in this home and when."
+            ],
+            [
+                "Yearly reminder",
+                "Sent before the season starts, not in the middle of it."
+            ]
+        ],
+        "prep": [
+            "Ten most common jobs with prices",
+            "Areas you reach within an hour",
+            "Technician names and photos",
+            "Your guarantee on repairs"
+        ],
+        "not": "If you work alone and your week is full, an app adds messages, not money. Build it when you hire the second technician.",
+        "after": "You send people into homes. Show the technician’s name and photo before the visit, and keep a number that is answered.",
+        "q": [
+            [
+                "Can I add new services later?",
+                "Yes. Add a service, price and photo in the panel. A new type of booking flow may need a small update."
+            ],
+            [
+                "How does the customer know the final price?",
+                "The visit fee and common jobs are listed. For anything else your technician sends the price and waits for a yes before starting."
+            ]
+        ]
+    },
+    "laundry-tailoring-pickup-app": {
+        "h": "Laundry and tailoring app in Pakistan",
+        "s": "Laundry App Development in Pakistan | Dry Cleaning",
+        "k": "laundry app development",
+        "d": "An app for laundries, dry cleaners and tailors: price for each garment, pickup slots, saved measurements and a ready message. One fixed price.",
+        "a": "A laundry app counts the clothes at pickup and tells the customer when they are ready. Flutter Lab builds it for Android and iPhone for {app}, once. It has a price for each garment, pickup slots and, for tailors, saved measurements.",
+        "u": "Laundry app mein pickup par kapray gine jaate hain aur tayyar hone par message jata hai. Flutter Lab {app} mein, ek dafa, app banata hai. Tailor ke liye naap bhi save rehta hai.",
+        "why": [
+            "The two complaints in this trade are “a piece is missing” and “is it ready?”. A count with a photo at the door settles the first. A status message removes the second.",
+            "For a tailor the treasure is the measurement book. Once it is on a phone, a customer in another city can order again without a visit."
+        ],
+        "screens": [
+            [
+                "Garment list",
+                "Wash, press or dry-clean, priced by piece."
+            ],
+            [
+                "Pickup and return",
+                "Two slots chosen together."
+            ],
+            [
+                "Count at the door",
+                "Pieces and visible stains noted before the bag leaves."
+            ],
+            [
+                "Ready message",
+                "Sent when the last piece is packed."
+            ],
+            [
+                "Measurements",
+                "Saved for each person in the family, with the date taken."
+            ]
+        ],
+        "prep": [
+            "Rate list by garment",
+            "Usual time for each service",
+            "Areas and free pickup limit",
+            "Your rule for lost or damaged items"
+        ],
+        "not": "If all your work comes from one hotel or hostel, you need a monthly count sheet, not a customer app.",
+        "after": "Tags matter more than software. Use a numbered tag that matches the order, and the app stays right.",
+        "q": [
+            [
+                "Can families pay monthly?",
+                "Yes. You can offer a package with a number of pieces and show what is left."
+            ],
+            [
+                "Can a tailor show fabric and styles?",
+                "Yes. Customers choose a collar, cuff and length, or send a photo of a suit they like."
+            ]
+        ]
+    },
+    "water-gas-cylinder-delivery-app": {
+        "h": "Water and gas delivery app in Pakistan",
+        "s": "Water Delivery App Development in Pakistan | 19L, LPG",
+        "k": "water delivery app",
+        "d": "An app for 19 litre water and LPG cylinder delivery: two-tap reorder, empty bottle count, prepaid coupons and route lists. One fixed price.",
+        "a": "A water delivery app repeats the last order in two taps and keeps count of empty bottles. Flutter Lab builds it for Android and iPhone for {app}, once. You can sell prepaid coupons and send each rider a list by area.",
+        "u": "Water delivery app mein do taps mein dobara order hota hai aur khaali botal ka hisaab rehta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Prepaid coupon bhi bech sakte hain.",
+        "why": [
+            "Your bottles are money sitting in other people’s kitchens. Most plants can say how many they sold this month. Few can say where the empties are.",
+            "Reordering is the easy win. The product, the address and the quantity almost never change, so nobody should have to explain them on the phone."
+        ],
+        "screens": [
+            [
+                "Same again",
+                "Last quantity and address, ready to send."
+            ],
+            [
+                "Empties",
+                "Bottles or cylinders out, returned and still owed."
+            ],
+            [
+                "Coupons",
+                "Bought in advance, used one at a time."
+            ],
+            [
+                "Floor and gate notes",
+                "Saved once for every rider."
+            ],
+            [
+                "Area list",
+                "Today’s homes and offices in one message."
+            ]
+        ],
+        "prep": [
+            "Customer list with bottles held",
+            "Deposit for each bottle or cylinder",
+            "Days you deliver to each area",
+            "Your water test report or gas dealer papers"
+        ],
+        "not": "If offices take a fixed number each week, a standing order and a monthly bill are enough for them. Keep the app for homes.",
+        "after": "For LPG, safety comes first. Show leak advice and an emergency number in the app, and let only trained staff connect a cylinder.",
+        "q": [
+            [
+                "What happens when a bottle is not returned?",
+                "It stays on the customer’s count. You set how many may be out before a deposit is needed."
+            ],
+            [
+                "Can offices order for several branches?",
+                "Yes. One account can hold several addresses and get one bill."
+            ]
+        ]
+    },
+    "furniture-hardware-store-app": {
+        "h": "Furniture store app development in Pakistan",
+        "s": "Furniture Store App Development in Pakistan",
+        "k": "furniture store app",
+        "d": "A catalogue app for furniture, home decor and hardware shops: rooms, sizes in feet, custom requests and showroom visits. One fixed price.",
+        "a": "A furniture app is a catalogue your buyers can search at home. Flutter Lab builds it for Android and iPhone for {app}, once. It groups pieces by room, shows sizes, takes custom requests for wood and fabric, and brings people to the showroom.",
+        "u": "Furniture app aap ka catalogue hai jo customer ghar baithe dekhta hai. Flutter Lab {app} mein, ek dafa, app banata hai. Size, polish aur fabric ki custom request bhi le sakte hain.",
+        "why": [
+            "Nobody buys a bedroom set in one sitting. They save it, measure the wall, ask the family and come back in three weeks. By then a social post has gone.",
+            "A catalogue with sizes and a saved list keeps your piece in that conversation. For hardware, the same idea works by project: everything for one bathroom on one list."
+        ],
+        "screens": [
+            [
+                "By room",
+                "Bedroom, lounge, dining, lights and sanitary."
+            ],
+            [
+                "Size on every item",
+                "Width, depth and height in feet and inches."
+            ],
+            [
+                "Custom request",
+                "Wood, polish, fabric and a photo of the space."
+            ],
+            [
+                "Family list",
+                "Saved pieces that can be shared as one link."
+            ],
+            [
+                "Visit",
+                "Showroom map, hours and a request to keep a piece on display."
+            ]
+        ],
+        "prep": [
+            "Photos on a plain background",
+            "Sizes and materials for each piece",
+            "Making time for custom work",
+            "Delivery and fitting charges by city"
+        ],
+        "not": "If every piece you make is one of a kind, a portfolio website will serve you better than a catalogue app.",
+        "after": "Say what is solid wood and what is board. Clear words here prevent the most painful complaint after delivery.",
+        "q": [
+            [
+                "Can customers see a price for custom furniture?",
+                "They can see a starting price. The final figure comes from you after size, wood and fabric are agreed."
+            ],
+            [
+                "Can it take an advance?",
+                "Yes. The order keeps the advance, the balance and the expected date in one place for both sides."
+            ]
+        ]
+    }
+}

@@ -1,0 +1,538 @@
+{
+    "lahore": {
+        "n": "Lahore",
+        "pop": "13 million",
+        "biz": {
+            "d": "Mobile app development in Lahore for restaurants, brands and clinics. Fixed price, ready in 7 to 10 days, tested on your phone before the balance.",
+            "a": "Flutter Lab builds Android and iPhone apps for Lahore businesses for {app}, once. You pay {deposit} to begin and {balance} after testing the app on your own phone. Work is done online, so you do not need to visit an office.",
+            "p": [
+                "Lahore eats out, and it orders in just as often. A place in Gulberg or Johar Town competes with twenty others on the same delivery screen, where the only thing a customer can compare is the discount. An app of your own takes regular customers off that screen.",
+                "The city is also a base for clothing brands, private clinics and academies. They share a different problem: many branches and one busy phone number. For them the first screen should ask “which branch?” before anything else."
+            ],
+            "first": [
+                [
+                    "restaurant-food-delivery-app",
+                    "for places with repeat delivery orders in two or three areas"
+                ],
+                [
+                    "clothing-fashion-ecommerce-app",
+                    "for brands that sell across the country from one Lahore store"
+                ],
+                [
+                    "clinic-doctor-appointment-app",
+                    "for clinics where the desk spends the evening on token calls"
+                ],
+                [
+                    "school-academy-management-app",
+                    "for schools with several campuses"
+                ]
+            ],
+            "q": [
+                [
+                    "Can one app cover branches in DHA, Johar Town and Model Town?",
+                    "Yes. The customer picks an area, and the order goes to the branch that serves it. Each branch can have its own hours and delivery fee."
+                ],
+                [
+                    "Do you have an office in Lahore?",
+                    "We work online from Multan and serve Lahore by WhatsApp and video call. You test the app on your own phone, so distance does not change the result."
+                ],
+                [
+                    "What do other companies charge?",
+                    "Agencies in Pakistan publish starting prices from about PKR 150,000. Our price guide lists them with links, so you can check each one yourself."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Flutter course in Lahore without the commute. Live weekly review on Zoom, real project code and a monthly price you can stop at any time.",
+            "a": "You can learn Flutter from anywhere in Lahore for {mentorship} a month. There is a live code review every Sunday at 8 PM on Zoom, and you study real project code between sessions. You can stop in any month.",
+            "p": [
+                "Lahore has more Flutter classes than any other city in the country, so you have a real choice. A classroom suits you if you need fixed hours and other people around you. Fees that we could read online run from PKR 25,000 for three months to PKR 45,000 for five.",
+                "Online suits you if you already lose two hours a day on Ferozepur Road or Canal Road. Put those hours into building. That is the honest difference: a class gives you a timetable, and we give you code and feedback."
+            ],
+            "who": [
+                "Students at a Lahore university who need a final project they can explain",
+                "Graduates preparing for interviews at local software houses",
+                "Working people who are free only on Sunday evening"
+            ],
+            "q": [
+                [
+                    "Which is better, an institute in Lahore or online?",
+                    "Go to an institute if you will not study alone. Choose online if you can give an hour a day by yourself and want someone to check your code each week."
+                ],
+                [
+                    "Can I see fees for Lahore institutes?",
+                    "Yes. Our fee guide lists what some Lahore institutes publish, with a link to each page and the date we checked it."
+                ]
+            ]
+        }
+    },
+    "karachi-central": {
+        "n": "Karachi",
+        "pop": "18.9 million",
+        "biz": {
+            "d": "Mobile app development in Karachi for food, pharmacy and wholesale. Area-based delivery, fixed price and a test on your own phone before you pay the rest.",
+            "a": "Flutter Lab builds Android and iPhone apps for Karachi businesses for {app}, once. Orders are sorted by area, which matters in a city this size. You pay {deposit} to begin and {balance} after you test the app.",
+            "p": [
+                "Karachi is not one delivery area. It is thirty. A kitchen in North Nazimabad cannot serve Clifton in forty minutes, and a promise to do so costs you the customer. So the first job of a Karachi app is to ask for the area and say no politely when it is too far.",
+                "It is also the country’s trading city. Importers around Saddar and Jodia Bazaar still take large orders by voice note. For them the useful app is not a shop. It is a clean order book for buyers who already have an account."
+            ],
+            "first": [
+                [
+                    "wholesale-b2b-distribution-app",
+                    "for importers and distributors with regular shopkeepers"
+                ],
+                [
+                    "pharmacy-medicine-delivery-app",
+                    "for medical stores with monthly refill customers"
+                ],
+                [
+                    "courier-rider-gps-app",
+                    "for same-city parcel services"
+                ],
+                [
+                    "restaurant-food-delivery-app",
+                    "for kitchens that serve a few areas well"
+                ]
+            ],
+            "q": [
+                [
+                    "Can delivery fees change by area?",
+                    "Yes. Set a fee, a minimum order and a usual time for each area. Areas you do not serve can ask for pickup instead."
+                ],
+                [
+                    "What happens to orders when the internet is down?",
+                    "The customer sees that the order was not sent and can try again. Nothing is taken from them, and you do not get half an order."
+                ],
+                [
+                    "Can buyers in the wholesale market pay later?",
+                    "Yes, if you allow it. Credit is given by you, account by account, and the slip shows it clearly."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Learn Flutter online from Karachi. No travel across the city, weekly live review on Zoom, real project code and a monthly price you can stop.",
+            "a": "From Karachi you can join the Flutter mentorship for {mentorship} a month. The live session is on Sunday at 8 PM on Zoom, and all project code is online, so there is no travel at all.",
+            "p": [
+                "In Karachi the class is often not the hard part. Getting there is. A two-hour lesson can take five hours of a day when you cross the city for it, and most people quit for that reason, not because of the code.",
+                "Karachi also has strong free programmes, such as Saylani and Bano Qabil. Apply to them. If you get a seat, take it. Use us for the part after the basics, when you need to read bigger projects and have your own work reviewed."
+            ],
+            "who": [
+                "Students of a free programme who want harder projects",
+                "People on evening shifts who study late",
+                "Freelancers who already build small apps and want cleaner code"
+            ],
+            "q": [
+                [
+                    "I got a seat at a free institute. Should I still join?",
+                    "Finish the free course first. Join later, for a month or two, when you want your own project reviewed."
+                ],
+                [
+                    "What if the power goes during the live session?",
+                    "Tell us on WhatsApp. You can send your question and code, and we take it up in the next review."
+                ]
+            ]
+        }
+    },
+    "islamabad": {
+        "n": "Islamabad",
+        "pop": "1.1 million",
+        "biz": {
+            "d": "Mobile app development in Islamabad for clinics, property, cafes and services. Clear written quote, fixed price and full source code.",
+            "a": "Flutter Lab builds Android and iPhone apps for Islamabad businesses for {app}, once. You get a written scope, a test version on day 5 and the source code at the end. You pay {deposit} to begin.",
+            "p": [
+                "Islamabad is small, well planned and careful with its money. Customers here read terms, ask for a receipt and expect a time to be kept. An app that shows a fee, a slot and a cancellation rule fits the way the city already works.",
+                "Sectors make the job easier too. “F-10” or “G-13” is a better address than most cities can offer, so area rules are simple and visits can be planned in a sensible order."
+            ],
+            "first": [
+                [
+                    "clinic-doctor-appointment-app",
+                    "for private clinics that work by appointment"
+                ],
+                [
+                    "real-estate-property-app",
+                    "for agencies with buyers living abroad"
+                ],
+                [
+                    "home-services-handyman-app",
+                    "for repair teams that cover several sectors a day"
+                ],
+                [
+                    "travel-hajj-umrah-agency-app",
+                    "for travel offices with families comparing packages"
+                ]
+            ],
+            "q": [
+                [
+                    "Do you give a written agreement?",
+                    "Yes. The quote lists what is included, the price, the dates and what happens if you are not satisfied. You accept it before paying."
+                ],
+                [
+                    "Can the app be in English and Urdu?",
+                    "Yes. Tell us at the start. The two languages change the layout, so it is easier to plan than to add later."
+                ],
+                [
+                    "Can you work with our IT team?",
+                    "Yes. We can hand the source code to your own developer and explain how it is arranged."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Flutter mentorship for Islamabad students and professionals. Weekly live code review, clean project structure and a monthly price.",
+            "a": "In Islamabad you can learn Flutter for {mentorship} a month with a live code review every Sunday at 8 PM on Zoom. It fits around university or a day job, and you can stop in any month.",
+            "p": [
+                "Islamabad’s universities teach the theory of software well. What many graduates miss is the ordinary part: naming things clearly, splitting a screen into pieces, reading somebody else’s code without fear.",
+                "That is what we spend Sundays on. You bring something you wrote, we read it together, and you leave with two or three things to change."
+            ],
+            "who": [
+                "Final year students who want a project that stands up to questions",
+                "Backend developers adding a mobile skill",
+                "Graduates waiting for a job offer who want to use the time well"
+            ],
+            "q": [
+                [
+                    "I know Java. How long until I can build an app?",
+                    "If you can already program, two to four weeks of steady work is usually enough for a first simple app. Good structure takes longer."
+                ],
+                [
+                    "Can you help with a final year project?",
+                    "Yes. We review your design and your code. We do not write it for you, because you must explain it to the examiner."
+                ]
+            ]
+        }
+    },
+    "rawalpindi": {
+        "n": "Rawalpindi",
+        "pop": "3.4 million",
+        "biz": {
+            "d": "Mobile app development in Rawalpindi for bakeries, shops and home services. Fixed price, simple panel and a test on your phone before the balance.",
+            "a": "Flutter Lab builds Android and iPhone apps for Rawalpindi businesses for {app}, once. It works for a single shop in Saddar or a team that serves both Pindi and Islamabad. You pay {deposit} to begin.",
+            "p": [
+                "Many Rawalpindi businesses have grown by word of mouth over decades. The shop is known, the owner is known, and the phone is always busy. An app here should protect that trust, not replace it: same name, same people, less waiting on the line.",
+                "The second fact is geography. A bakery on Murree Road or a repair team in Bahria Town sells to two cities. Decide early whether you serve both, because fees and times are not the same."
+            ],
+            "first": [
+                [
+                    "bakery-sweets-cake-order-app",
+                    "for bakeries that take custom cakes by phone"
+                ],
+                [
+                    "electronics-mobile-shop-app",
+                    "for mobile and laptop dealers around Saddar"
+                ],
+                [
+                    "home-services-handyman-app",
+                    "for AC and repair teams in housing societies"
+                ],
+                [
+                    "grocery-karyana-mart-app",
+                    "for marts with monthly customers"
+                ]
+            ],
+            "q": [
+                [
+                    "Can I serve Rawalpindi and Islamabad from one app?",
+                    "Yes. Set the areas in both cities with their own fee and time. The customer sees only the choice that fits the address."
+                ],
+                [
+                    "My staff are not technical. Can they use the panel?",
+                    "If they can use WhatsApp, they can use it. We show them the four daily jobs: new order, change price, hide item, close shop."
+                ],
+                [
+                    "Can customers still call us?",
+                    "Yes. Keep the number in the app. The aim is fewer calls, not none."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Learn Flutter from Rawalpindi with a weekly live review, real project code and a monthly price. A plan for beginners and working people.",
+            "a": "You can learn Flutter from Rawalpindi for {mentorship} a month. You study in your own hours and bring your code to a live Zoom review on Sunday at 8 PM.",
+            "p": [
+                "People in Rawalpindi often ask one thing first: is my laptop good enough? Usually it is. With 8 GB of memory and an Android phone on a cable you can build and test real apps. You do not need a Mac to begin.",
+                "The second question is time. An hour a day, five days a week, beats a ten-hour Sunday. Missing one day is normal. Missing two weeks is how people stop."
+            ],
+            "who": [
+                "Beginners with an ordinary Windows laptop",
+                "People changing career who need a slow, steady start",
+                "Students who tried video courses and got stuck"
+            ],
+            "q": [
+                [
+                    "Do I need to know English well?",
+                    "You need to read simple English, because code and errors are in English. We explain in Urdu when it helps."
+                ],
+                [
+                    "Do I need a Mac for iPhone apps?",
+                    "Not to learn. You need one, or a cloud build service, when you publish on the App Store."
+                ]
+            ]
+        }
+    },
+    "faisalabad": {
+        "n": "Faisalabad",
+        "pop": "3.7 million",
+        "biz": {
+            "d": "Mobile app development in Faisalabad for textile, wholesale and retail. Trade units, buyer price groups and a clear packing slip at one fixed price.",
+            "a": "Flutter Lab builds Android and iPhone apps for Faisalabad businesses for {app}, once. Textile and wholesale sellers can list by metre, suit, than or carton. You pay {deposit} to begin and {balance} after your test.",
+            "p": [
+                "Faisalabad runs on cloth. A buyer in another city wants three things before he orders: a true picture of the design, the rate for his quantity and proof that it is in stock. Today that takes a chain of photos and voice notes for each design number.",
+                "An app turns that chain into a catalogue with design numbers. Each buyer sees his own rate. When a design is finished it disappears, and nobody orders it by mistake."
+            ],
+            "first": [
+                [
+                    "wholesale-b2b-distribution-app",
+                    "for cloth merchants with regular shop buyers"
+                ],
+                [
+                    "clothing-fashion-ecommerce-app",
+                    "for mills and brands that now sell to the public"
+                ],
+                [
+                    "water-gas-cylinder-delivery-app",
+                    "for suppliers to homes and factories"
+                ],
+                [
+                    "laundry-tailoring-pickup-app",
+                    "for tailors and stitching units"
+                ]
+            ],
+            "q": [
+                [
+                    "Can I sell by metre and by suit in one app?",
+                    "Yes. Each item has its own unit, and one item can be sold in two units with two prices."
+                ],
+                [
+                    "Can I hide my rates from the public?",
+                    "Yes. Visitors see the designs. Rates open only for buyers you approve."
+                ],
+                [
+                    "How do I add 500 designs?",
+                    "Send a file with design numbers and photos named the same way. We load the first set and show you how to add the next season."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Flutter course for Faisalabad students, online. Real project code, live review on Sunday evening and a monthly price you can stop.",
+            "a": "From Faisalabad you can join the Flutter mentorship for {mentorship} a month. You get project code to study and a live review on Sunday at 8 PM on Zoom. There is no need to move to Lahore.",
+            "p": [
+                "Good students leave Faisalabad for Lahore because the classes are there. That made sense before code was online. Rent, food and travel in another city cost far more than any course fee.",
+                "There is also a practical reason to stay. The city is full of businesses that need simple order and stock apps. A student who builds one small, real app for a family shop learns more than from ten practice screens."
+            ],
+            "who": [
+                "Students who do not want to pay rent in another city",
+                "People from trading families who want to build a tool for their own business",
+                "Freelancers looking for a second skill"
+            ],
+            "q": [
+                [
+                    "Can I build an app for my family business as practice?",
+                    "Yes, and we recommend it. Real users find real problems. Start with one screen that saves them time."
+                ],
+                [
+                    "Will I get work after this?",
+                    "Nobody can promise that. What you can control is a portfolio of apps you understand and can explain."
+                ]
+            ]
+        }
+    },
+    "multan": {
+        "n": "Multan",
+        "pop": "2.2 million",
+        "biz": {
+            "d": "Mobile app development in Multan by a local developer. Apps for sweets, mango sellers, clinics and shops at one fixed price, ready in 7 to 10 days.",
+            "a": "Flutter Lab is based in Multan and builds Android and iPhone apps for {app}, once. You deal with the developer directly. You pay {deposit} to begin and {balance} after you test the app on your phone.",
+            "p": [
+                "This is our own city, so we can be specific. Multan sells things that travel: sohan halwa, mangoes, blue pottery, embroidered cloth. Customers in Lahore and Karachi already want them, and many still order by calling a shop they visited once.",
+                "For these sellers, the app must do two jobs well: a packing weight that makes the delivery charge right, and a season switch. Mango orders in June should not look like an empty shop in December."
+            ],
+            "first": [
+                [
+                    "bakery-sweets-cake-order-app",
+                    "for sohan halwa and sweet shops that ship to other cities"
+                ],
+                [
+                    "clothing-fashion-ecommerce-app",
+                    "for embroidery and hand-made cloth"
+                ],
+                [
+                    "clinic-doctor-appointment-app",
+                    "for clinics with patients from nearby towns"
+                ],
+                [
+                    "dairy-milk-meat-delivery-app",
+                    "for daily milk routes"
+                ]
+            ],
+            "q": [
+                [
+                    "Can we meet in Multan?",
+                    "Most work is done online, which is faster for both sides. If a meeting would help, ask on WhatsApp and we will see what is possible."
+                ],
+                [
+                    "Can the app work out delivery to other cities?",
+                    "Yes. Set a charge by weight and city group. The customer sees it before paying."
+                ],
+                [
+                    "Can I sell mangoes only in season?",
+                    "Yes. Set opening and closing dates for the item. You can take early requests before the season starts."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Flutter mentorship from a Multan developer. Weekly live review, project code you can study and a monthly price you can stop at any time.",
+            "a": "Flutter Lab is based in Multan. You can join the mentorship for {mentorship} a month, study real project code and bring your work to a live review on Sunday at 8 PM on Zoom.",
+            "p": [
+                "For a long time the advice in Multan was simple: if you want to work in software, move. Remote work has changed that. Your client does not ask which city you live in. They ask to see what you have built.",
+                "So we start with that. In the first month you finish one small app and put it on GitHub with a clear description. It is modest, but it is yours, and it is the first link you can send to anyone."
+            ],
+            "who": [
+                "Students of local universities and colleges",
+                "People from nearby towns with a steady internet connection",
+                "Women who prefer to learn from home"
+            ],
+            "q": [
+                [
+                    "Is there a classroom in Multan?",
+                    "The mentorship is online, so everyone gets the same review wherever they live."
+                ],
+                [
+                    "I live in a small town near Multan. Can I join?",
+                    "Yes. A normal mobile connection is usually enough for the code and the call. Turn your camera off if the signal is weak."
+                ]
+            ]
+        }
+    },
+    "peshawar": {
+        "n": "Peshawar",
+        "pop": "1.9 million",
+        "biz": {
+            "d": "Mobile app development in Peshawar for food, dry fruit, travel and retail. Works on low-cost phones and weak signal. One fixed price.",
+            "a": "Flutter Lab builds Android and iPhone apps for Peshawar businesses for {app}, once. We keep them light, so they open quickly on low-cost phones. You pay {deposit} to begin and {balance} after your own test.",
+            "p": [
+                "Peshawar’s best-known products are bought by weight and by grade: dry fruit, tea, spices, chappal by size and leather. Pictures alone do not sell these. The customer wants to know which grade, how fresh and whether the scale is honest.",
+                "So the product screen carries more words than usual, and the price changes with weight. Test it on a simple phone with slow data too, because that is what many buyers in the province use."
+            ],
+            "first": [
+                [
+                    "grocery-karyana-mart-app",
+                    "for dry fruit, tea and spices sold by weight"
+                ],
+                [
+                    "travel-hajj-umrah-agency-app",
+                    "for travel offices with family groups"
+                ],
+                [
+                    "car-rental-booking-app",
+                    "for cars and vans to Swat and Chitral"
+                ],
+                [
+                    "restaurant-food-delivery-app",
+                    "for restaurants with family orders"
+                ]
+            ],
+            "q": [
+                [
+                    "Will the app work on cheap phones?",
+                    "It should. We keep photos small, and you test the app yourself before you pay. Try it on the cheapest phone your staff or customers use."
+                ],
+                [
+                    "Can the app be in Pashto?",
+                    "Yes, if you give us the text. We build the screens so a language can be added without a new app."
+                ],
+                [
+                    "Can I take orders from other provinces?",
+                    "Yes. Set delivery charges by weight and city group, and choose where cash on delivery is allowed."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Learn Flutter online from Peshawar and KP. Light setup, live weekly review, real project code and a monthly price you can stop.",
+            "a": "From Peshawar or anywhere in KP you can learn Flutter for {mentorship} a month. The setup is light, the review is live on Sunday at 8 PM on Zoom, and you can stop in any month.",
+            "p": [
+                "Learners in KP tell us the same two things. The nearest good class is far, and the internet is not the same every day. The course is arranged around both. Code is downloaded once and studied offline. Only the Sunday review needs a call.",
+                "If you miss the call, send your code and your question in writing. A written question is often better, because you have to understand the problem to describe it."
+            ],
+            "who": [
+                "Students in Peshawar, Mardan, Abbottabad and Swat",
+                "People with internet for only a few hours a day",
+                "Anyone who prefers to ask in writing"
+            ],
+            "q": [
+                [
+                    "How much data do I need?",
+                    "The first setup is the large part, several gigabytes. After that, daily work uses very little."
+                ],
+                [
+                    "Can I join from a village?",
+                    "Yes, if you can download the tools once and send files. Many tasks work without a connection."
+                ]
+            ]
+        }
+    },
+    "sialkot": {
+        "n": "Sialkot",
+        "pop": "0.9 million",
+        "biz": {
+            "d": "Mobile app development in Sialkot for sports goods, surgical and leather exporters. Catalogue and quote apps in English at one fixed price.",
+            "a": "Flutter Lab builds Android and iPhone apps for Sialkot makers and exporters for {app}, once. Buyers abroad browse your catalogue in English and send a quote request. You pay {deposit} to begin.",
+            "p": [
+                "Sialkot sells to the world, so its app is rarely a shopping cart. A club in Germany or a clinic in Dubai does not press “buy” on 500 pieces. They look at the range, check sizes and material, and ask for a price with their logo on it.",
+                "That is a catalogue app with a quote button. Each request arrives with item codes, quantity and artwork, so your export desk answers with a figure and not with ten questions."
+            ],
+            "first": [
+                [
+                    "wholesale-b2b-distribution-app",
+                    "for makers with repeat buyers and price groups"
+                ],
+                [
+                    "clothing-fashion-ecommerce-app",
+                    "for sportswear and leather brands selling single pieces"
+                ],
+                [
+                    "gym-fitness-club-app",
+                    "for clubs and academies in the city"
+                ],
+                [
+                    "courier-rider-gps-app",
+                    "for local pickup and parcel services"
+                ]
+            ],
+            "q": [
+                [
+                    "Can buyers upload a logo for custom kits?",
+                    "Yes. They attach the artwork, choose quantity and sizes, and the request reaches you as one file."
+                ],
+                [
+                    "Can prices show in dollars?",
+                    "Yes. You can show a currency by country, or hide prices and ask for a quote request."
+                ],
+                [
+                    "Can I show certificates?",
+                    "Yes. Add a page with your current certificates and their dates. Remove them when they expire."
+                ]
+            ]
+        },
+        "learn": {
+            "d": "Flutter mentorship for Sialkot students and exporters’ families. Build a real catalogue app while you learn, with a weekly live review.",
+            "a": "From Sialkot you can learn Flutter for {mentorship} a month with a live Zoom review on Sunday at 8 PM. A good first project here is a small catalogue app for a local maker.",
+            "p": [
+                "Sialkot gives a learner something most cities cannot: a real client next door. Thousands of small workshops have good products and an old PDF. Turning that PDF into a searchable app is exactly the right size for a second project.",
+                "It also teaches the skills that companies ask about: lists, search, images that load quickly and a form that sends clean data."
+            ],
+            "who": [
+                "Students with a family workshop or factory",
+                "People working in export offices who want a technical skill",
+                "Designers who want to build what they draw"
+            ],
+            "q": [
+                [
+                    "Which project should I build first?",
+                    "A catalogue with ten items, a search box and a detail screen. It is small enough to finish and useful enough to show."
+                ],
+                [
+                    "Can I charge a local business for it?",
+                    "Yes, when it works and you can support it. Agree the scope in writing, even with a relative."
+                ]
+            ]
+        }
+    }
+}

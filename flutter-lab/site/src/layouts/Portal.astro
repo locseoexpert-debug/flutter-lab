@@ -1,0 +1,10 @@
+---
+import '../styles/main.css';import '../styles/portal.css';
+import { current, type Student } from '../lib/student';
+interface Props { title: string; who?: Student | null; at?: string }
+const { title, at } = Astro.props, who = Astro.props.who === undefined ? await current(Astro.cookies) : Astro.props.who, pk = who?.market === 'pk';
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Flutter Lab students</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.png"><link rel="preload" href="/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin></head>
+<body class="portal"><a class="skip" href="#main">Skip to content</a>
+<header class="p-top"><div class="wrap"><a class="logo" href={who ? '/student/' : '/'}><img src="/img/mark.webp" alt="" width="36" height="36"><span>Flutter Lab</span></a>{who && <nav aria-label="Student"><a href="/student/" aria-current={at === 'home' ? 'page' : undefined}>{pk ? 'Mere lessons' : 'My lessons'}</a><a href="/student/account/" aria-current={at === 'account' ? 'page' : undefined}>Account</a>{who.state === 'on' && <a class:list={['left', { soon: who.left <= 5 }]} href="/student/renew/">{who.left > 1 ? `${who.left} ${pk ? 'din baqi' : 'days left'}` : who.left === 1 ? (pk ? '1 din baqi' : '1 day left') : pk ? 'Aaj aakhri din' : 'Last day'}</a>}</nav>}</div></header>
+<main id="main"><slot /></main></body></html>

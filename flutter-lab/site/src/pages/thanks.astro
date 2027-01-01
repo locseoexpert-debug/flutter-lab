@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import { settings } from '../lib/db';const s = await settings();
+---
+<Base market="global" title="Thank you | Flutter Lab" description="Form received" noindex pair={null} bar={false}><section><div class="narrow stack"><h1>We have your message</h1><p class="lead">You get an answer in writing within one working day. Look in your spam folder too. If it is urgent, write to us on WhatsApp.</p><div class="acts"><a class="btn wa" href={'https://wa.me/' + s.whatsapp}>Write on WhatsApp</a><a class="btn line" href="/guides/">Read our guides</a></div></div></section></Base>

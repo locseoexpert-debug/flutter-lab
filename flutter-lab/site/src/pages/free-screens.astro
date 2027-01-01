@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';import Form from '../components/Form.astro';import { prices, settings } from '../lib/db';const s = await settings(), t = (await prices('global')).tok;
+---
+<Base market="global" title="Two Free Screens of Your App | Flutter Lab" description="Send your business name and a link. We draw two screens of your app at no charge, so you can see it before you decide." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">See two screens of your app, free</h1><p class="lead" style="margin-bottom:40px">Your name, your colours and a few of your real products. You can keep the pictures, even if you never hire us.</p><div class="form-row"><Form market="global" form="screens" /><aside class="aside"><h2>What you get</h2><ul class="ticks"><li>Two pictures: the main screen and the order or booking screen.</li><li>An honest note: does an app make sense for you now?</li><li>No call, no card and no list that emails you every week.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>Or write on WhatsApp: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

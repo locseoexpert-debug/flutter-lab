@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';import Form from '../../components/Form.astro';import { prices, settings } from '../../lib/db';const s = await settings(), t = (await prices('global')).tok;
+---
+<Base market="global" title="Join the Flutter Mentorship | Flutter Lab" description="Choose a plan, tell us where you are with Flutter and pay by Payoneer, US bank transfer or Remitly. No automatic renewal." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">Join the mentorship</h1><p class="lead" style="margin-bottom:40px">Two short steps. You see the invoice and payment details right after.</p><div class="form-row"><Form market="global" form="mentorship" /><aside class="aside"><h2>Good to know</h2><ul class="ticks"><li>Plans never renew by themselves.</li><li>We add you to the projects when the payment arrives.</li><li>The live review is on Sunday, 8 PM in Pakistan, 3 PM GMT.</li><li>You can ask for a refund in 14 days if you have not used the period.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>Or write on WhatsApp: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

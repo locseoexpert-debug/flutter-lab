@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';import { prices, settings } from '../../lib/db';const t = (await prices('pk')).tok, s = await settings();
+---
+<Base market="pk" title="Shara’it | Flutter Lab" description="Flutter Lab ke saath app aur mentorship ke kaam ki shara’it, aasan lafzon mein."><section class="page-top"><div class="narrow"><h1>Shara’it</h1><div class="prose">
+<p>Aakhri tabdeeli: 2 January 2027. Flutter Lab Muhammad Numan Latif Multan se chalate hain. Invoice ada karne ka matlab hai ke aap yeh shara’it aur apne project ka likha hua scope maante hain.</p>
+<h2>Kaam aur price</h2><p>Screens, price aur tareekhein pehle likh kar tay hoti hain. Invoice ki price badalti nahi. Nayi cheez ki alag price hoti hai aur aap ki haan ke baad shuru hoti hai.</p>
+<h2>Payment</h2><p>Payment SadaPay, NayaPay ya HBL se hoti hai. Sirf apne invoice page wala account istemal karein. Kaam tab shuru hota hai jab paise account mein aa jayein. Screenshot kaafi nahi, hum account check karte hain.</p>
+<h2>Aap ki zimmedari</h2><p>Photos, naam aur maal ki maloomat aap ki apni honi chahiye. Google aur Apple ke accounts aap ke naam par bante hain aur un ki fee aap dete hain. Jo aap bechte hain us ke qanoon aap ki zimmedari hain.</p>
+<h2>Code kis ka hai?</h2><p>Kaam mukammal aur payment poori hone par aap ke liye bana source code aap ka hai. Open-source packages ki apni licences hain. Hum apne aam hisse doosre projects mein istemal kar sakte hain, aap ke naam ya data ke baghair.</p>
+<h2>Delivery ke baad</h2><p>Jo cheez scope ke mutabiq kaam na kare, hum theek karte hain. Google ya Apple baad mein kuch badlein to woh naya kaam hai. Care plan is ke liye hai, lekin zaroori nahi.</p>
+<h2>Mentorship</h2><p>Projects se seekhein aur un ke hisse apni app mein lagayen. Poora project bechna, share karna ya publish karna mana hai. Student login sirf aap ke liye hai aur ek waqt mein do devices par chalta hai. Login, videos ya un ke link kisi ko na dein. Plan khatam hone par access band ho jata hai. Progress save rehti hai aur renew karne par wahin se shuru hota hai.</p>
+<h2>Hadd</h2><p>Hum sales, downloads ya store ki approval date ka wada nahi karte. Hamare kaam ki wajah se masla ho to zimmedari us raqam tak hai jo aap ne us project ke liye di, jahan tak qanoon ijazat de.</p>
+<h2>Masla ho to</h2><p>Pehle <a href={'mailto:' + s.email}>{s.email}</a> ya <a href={'https://wa.me/' + s.whatsapp}>WhatsApp</a> par likhein. In shara’it par Pakistan ka qanoon lagta hai.</p></div></div></section></Base>

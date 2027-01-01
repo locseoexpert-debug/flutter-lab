@@ -1,0 +1,640 @@
+{
+    "month": [
+        [
+            "Week 1",
+            "Run one of the shared projects on your own phone and change three small things in it"
+        ],
+        [
+            "Week 2",
+            "Pick a small app of your own and write down its screens"
+        ],
+        [
+            "Week 3",
+            "Build the first screen and bring it to the Sunday review"
+        ],
+        [
+            "Week 4",
+            "Fix what we found, put the code on GitHub and decide whether you need another month"
+        ]
+    ],
+    "vs-pny-trainings-flutter-course": {
+        "o": "PNY Trainings",
+        "h": "PNY Trainings Flutter course or online mentorship?",
+        "s": "PNY Trainings Flutter Course vs Online Mentorship",
+        "k": "pny trainings flutter course",
+        "d": "PNY Trainings or Flutter Lab? Who each one suits, what to ask before you pay, and how a class differs from weekly code review.",
+        "a": "Choose PNY Trainings if you want a classroom, fixed hours and a certificate from a known institute. Choose Flutter Lab if you can study alone and want your own code reviewed each week, for {mentorship} a month.",
+        "u": "Agar aap ko classroom, fixed time aur certificate chahiye to PNY behtar hai. Agar aap khud parh sakte hain aur apna code har hafte check karwana chahte hain to Flutter Lab {mentorship} mahina.",
+        "p": [
+            "PNY runs several Flutter programmes in Lahore, from a two-month introduction to a longer diploma that adds AI tools. Their pages describe live and recorded sessions. That is a full timetable, and for many people a timetable is the reason they finish.",
+            "We do something smaller. There is no batch. You read working projects, build your own, and once a week somebody experienced tells you what is wrong with it."
+        ],
+        "them": [
+            "You study better with classmates",
+            "Your family or employer wants an institute certificate",
+            "You are starting from zero and need someone to set the pace"
+        ],
+        "us": [
+            "You know the basics and feel stuck",
+            "You want to read complete projects, not only exercises",
+            "You cannot commit to fixed hours"
+        ],
+        "ask": [
+            "What is the full fee, with registration and exam?",
+            "Who teaches, and can I sit in one class?",
+            "May I see two projects from the last batch?",
+            "What is the refund rule after the first week?"
+        ],
+        "drop": [
+            1
+        ],
+        "q": [
+            [
+                "Can I do both?",
+                "Yes. Some learners take the class for structure and use a month of review near the end, when they build their own project."
+            ]
+        ]
+    },
+    "vs-nexusberry-flutter-course": {
+        "o": "NexusBerry",
+        "h": "NexusBerry Flutter course or monthly mentorship?",
+        "s": "NexusBerry Flutter Course Fee vs Monthly Mentorship",
+        "k": "nexusberry flutter course",
+        "src": [
+            "NexusBerry fee page",
+            "https:\/\/nexusberry.com\/nexusberry-fee-structure"
+        ],
+        "d": "NexusBerry lists its Flutter course at Rs 45,000 for five months. See how that compares with a monthly mentorship and which one suits you.",
+        "a": "NexusBerry’s fee page lists Flutter at Rs 45,000 for five months. Flutter Lab is {mentorship} a month with no fixed end. The first gives you a planned course. The second gives you project code and a weekly review.",
+        "u": "NexusBerry ki website par Flutter course Rs 45,000 ka hai, paanch mahine. Flutter Lab {mentorship} mahina hai. Pehla poora course hai, doosra project code aur har hafte review.",
+        "p": [
+            "We read the NexusBerry fee page on 30 December 2026. It lists small batches, topics from layout to store release and, for its courses in general, live sessions with recordings. For a beginner who wants one plan from start to finish, that is a fair offer.",
+            "Compare by months, not by total. If you stay five months with us you pay five monthly fees, and you must plan your own study. If you need only two months of review, you pay for two."
+        ],
+        "them": [
+            "You want a complete syllabus in order",
+            "You like small live classes",
+            "You can pay the course fee and attend for five months"
+        ],
+        "us": [
+            "You already finished a beginner course",
+            "You want to pay month by month",
+            "You have your own app idea and need feedback on it"
+        ],
+        "ask": [
+            "Is the listed fee still current?",
+            "How many students are in one batch?",
+            "Do I keep access to recordings after the end?",
+            "Is there help after the last class?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "Which one is cheaper?",
+                "For one to three months, the monthly plan costs less. The better question is whether you will study without a class. If not, the course is worth its price."
+            ]
+        ]
+    },
+    "vs-azadchaiwala-app-course": {
+        "o": "AzadChaiwala Institute",
+        "h": "AzadChaiwala app course or online mentorship?",
+        "s": "AzadChaiwala App Development Course vs Mentorship",
+        "k": "azadchaiwala app development course",
+        "d": "Thinking about the AzadChaiwala app course? Compare campus life, cost and code review, with a list of questions to ask before you pay.",
+        "a": "A campus programme changes your whole day, and that is its strength and its cost. Flutter Lab is online for {mentorship} a month. You stay at home, study real projects and have your code reviewed on Sunday.",
+        "u": "Campus program mein mahaul milta hai, lekin rehne aur safar ka kharcha bhi hota hai. Flutter Lab online hai, {mentorship} mahina, ghar se.",
+        "p": [
+            "Many people know this institute from its videos. If that style keeps you motivated, a campus with the same energy may suit you. Motivation is a real part of learning.",
+            "Add up the full cost before you decide. For a student from another city, room, food and travel can be more than tuition. Ask for the fee in writing, then add those three."
+        ],
+        "them": [
+            "You want to leave home and focus on one thing",
+            "You like the teacher’s style",
+            "You learn best with people around you"
+        ],
+        "us": [
+            "You must stay with your family or your job",
+            "Your budget is monthly",
+            "You want feedback on code more than lectures"
+        ],
+        "ask": [
+            "What is the total for the course, room and food?",
+            "How many hours a week are taught, and how many are practice?",
+            "What have last year’s students published?",
+            "Can I pay in parts?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "Is online learning enough to start freelancing?",
+                "It can be, if you finish projects and learn to talk to clients. Neither a campus nor a course can do that part for you."
+            ]
+        ]
+    },
+    "vs-aptech-mobile-app-course": {
+        "o": "Aptech Learning",
+        "h": "Aptech mobile app course or Flutter mentorship?",
+        "s": "Aptech Mobile App Course vs Flutter Mentorship",
+        "k": "aptech mobile app course",
+        "d": "Aptech teaches broad IT diplomas. Flutter Lab reviews your Flutter code each week. See which path fits your goal, time and budget.",
+        "a": "Aptech suits you if you want a broad IT diploma with many subjects. Flutter Lab suits you if you have chosen mobile apps and want depth in one tool, for {mentorship} a month.",
+        "u": "Aptech mein bohat se IT subjects aur diploma milta hai. Flutter Lab sirf Flutter par focus karta hai, {mentorship} mahina.",
+        "p": [
+            "These two are not really rivals. A diploma covers databases, web, networks and office skills over several terms. It opens your eyes if you do not know what you want to do.",
+            "If you already know that you want to build phone apps, breadth can feel slow. Depth in one tool, with work you can show, answers a mobile interview better."
+        ],
+        "them": [
+            "You are not sure which part of IT you like",
+            "You want a diploma with several terms",
+            "A centre is close to your home"
+        ],
+        "us": [
+            "You have chosen Flutter",
+            "You are already in a degree or diploma and want practice",
+            "You want to start this week"
+        ],
+        "ask": [
+            "Which version of Flutter is taught?",
+            "How many hours are Flutter only?",
+            "What does each term cost, and can I leave between terms?",
+            "Who recognises the diploma?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "Can I join while I am in an Aptech diploma?",
+                "Yes. The review is on Sunday evening, so it does not clash with weekday classes. Bring your diploma project if it uses Flutter."
+            ]
+        ]
+    },
+    "vs-corvit-flutter-course": {
+        "o": "Corvit Systems",
+        "h": "Corvit Flutter course or online mentorship?",
+        "s": "Corvit Systems Flutter Course vs Online Mentorship",
+        "k": "corvit flutter course",
+        "d": "Corvit is known for networking courses. See how its app training compares with a monthly Flutter mentorship and what to check first.",
+        "a": "Corvit is best known for networking and certification training. If you want a short classroom course at a branch, ask them for the current Flutter plan. For weekly review of your own app, Flutter Lab is {mentorship} a month.",
+        "u": "Corvit networking courses ke liye mashhoor hai. Flutter ke liye un se mojooda plan poochein. Apni app ka har hafte review chahiye to Flutter Lab {mentorship} mahina.",
+        "p": [
+            "An institute can be excellent in one field and ordinary in another. So judge the Flutter course, not the name on the door. Ask who teaches it and what that person has released.",
+            "The same test applies to us. Our project code is public on GitHub. Read some of it before you pay anything."
+        ],
+        "them": [
+            "You also want networking or a vendor certificate",
+            "A branch is near you",
+            "You prefer short, fixed courses"
+        ],
+        "us": [
+            "You want one skill, in depth",
+            "You live far from a branch",
+            "You want to see the code before you join"
+        ],
+        "ask": [
+            "Does the Flutter batch run every month, or only when enough people join?",
+            "What has the trainer published?",
+            "How many students share one trainer?",
+            "Is one-to-one time included or extra?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "I finished a short course. What is next?",
+                "Build one app that is not from the course. Then have someone read the code. That step shows what you really learned."
+            ]
+        ]
+    },
+    "vs-evs-flutter-course": {
+        "o": "EVS Training Institute",
+        "h": "EVS mobile app course or Flutter mentorship?",
+        "s": "EVS Mobile App Course vs Flutter Mentorship",
+        "k": "evs mobile app course",
+        "d": "Compare the EVS mobile app course with a monthly Flutter mentorship: class hours, practice, code review and the questions to ask.",
+        "a": "EVS offers classroom training for people who want to go somewhere and learn. Flutter Lab is for people who want to learn at home and have their work checked, for {mentorship} a month. You can stop in any month.",
+        "u": "EVS classroom training deta hai. Flutter Lab ghar se seekhne walon ke liye hai, {mentorship} mahina, aur kisi bhi mahine band kar sakte hain.",
+        "p": [
+            "Working people ask us about weekends more than about fees. A weekend class is a good answer if you live near it. Two evenings of travel can eat the time you meant to practise.",
+            "Whichever you choose, count practice hours, not class hours. A rough rule is two hours alone for every hour with a teacher."
+        ],
+        "them": [
+            "You can travel to the centre each week",
+            "You want face-to-face help",
+            "You need a place without distractions"
+        ],
+        "us": [
+            "You work full time",
+            "You study at night",
+            "You want written feedback you can read again"
+        ],
+        "ask": [
+            "Is there a weekend batch, and when does it start?",
+            "Can I repeat a class I missed?",
+            "How is my work marked?",
+            "What does the fee leave out?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "How many hours a week do I need?",
+                "Six to eight hours is enough to move forward. With less than four, people forget between sessions."
+            ]
+        ]
+    },
+    "vs-ideoversity-flutter-bootcamp": {
+        "o": "Ideoversity",
+        "h": "Ideoversity Flutter bootcamp or mentorship?",
+        "s": "Ideoversity Flutter Bootcamp vs Monthly Mentorship",
+        "k": "ideoversity flutter bootcamp",
+        "d": "Bootcamp or mentorship? Compare Ideoversity’s short, intense format with a monthly Flutter review and find out which one you will finish.",
+        "a": "A bootcamp is short and intense. A mentorship is slow and steady. Pick a bootcamp such as Ideoversity’s if you can clear your calendar. Pick Flutter Lab, at {mentorship} a month, if you cannot.",
+        "u": "Bootcamp thore waqt mein tez hota hai, mentorship aahista aur musalsal. Waqt poora de sakte hain to bootcamp, warna Flutter Lab {mentorship} mahina.",
+        "p": [
+            "Bootcamps work through pressure: daily tasks, a deadline and a group that notices when you are missing. People who finish often say the pressure was the best part.",
+            "The risk is the week after. Without the group, many stop. If you take a bootcamp, plan the next two months before it ends: one project, one person to review it."
+        ],
+        "them": [
+            "You have free months now",
+            "You like deadlines and group work",
+            "You want a clear finish date"
+        ],
+        "us": [
+            "You have exams, work or children",
+            "You finished a bootcamp and lost speed",
+            "You prefer to go deep on one project"
+        ],
+        "ask": [
+            "How many hours a day should I plan?",
+            "What happens if I fall behind?",
+            "Do students build their own idea or a set project?",
+            "Is there support after the last day?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "Can I join after a bootcamp?",
+                "Yes, that is a good time. Bring your bootcamp project and we start with a full review of it."
+            ]
+        ]
+    },
+    "vs-arfa-tower-flutter-institutes": {
+        "o": "institutes at Arfa Tower",
+        "h": "Flutter courses at Arfa Tower, Lahore, or online?",
+        "s": "Arfa Tower Lahore Flutter Courses vs Learning Online",
+        "k": "flutter courses arfa tower",
+        "d": "Classes at Arfa Tower or learning at home? Compare travel, class size and feedback, and see what to check before you choose.",
+        "a": "Arfa Tower is a technology park with several private academies, not one school. Quality differs from floor to floor. If you want to avoid travel, Flutter Lab offers live weekly review online for {mentorship} a month.",
+        "u": "Arfa Tower mein kai private academies hain, ek school nahi. Har ek ka mayar alag hai. Ghar se seekhna ho to Flutter Lab {mentorship} mahina.",
+        "p": [
+            "The building helps in one way: you are near people who work in software. Go to an event there even if you study elsewhere. A conversation can teach you what companies are really using.",
+            "It does not guarantee a good class. Visit, sit in for half an hour and look at the students’ screens. If everyone is copying from the projector, keep looking."
+        ],
+        "them": [
+            "You live near Ferozepur Road",
+            "You want to meet people in the field",
+            "You can visit three academies before you choose"
+        ],
+        "us": [
+            "Travel takes more than an hour",
+            "You want your screen looked at, not the projector",
+            "You live outside Lahore"
+        ],
+        "ask": [
+            "Which academy is this, and how long has it been here?",
+            "May I watch one class?",
+            "How many students are in the room?",
+            "Is the certificate from the academy or from the park?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "Is a class at Arfa Tower a government course?",
+                "Not by itself. Private academies rent space there. Ask who issues the certificate."
+            ],
+            [
+                "Does an address matter to employers?",
+                "Very little. They look at your code and how you explain it."
+            ]
+        ]
+    },
+    "saylani-smit-flutter-companion": {
+        "o": "Saylani SMIT",
+        "h": "Saylani SMIT Flutter: what to do while you wait and after",
+        "s": "Saylani SMIT Flutter Course: Waiting List and Next Steps",
+        "k": "saylani smit flutter course",
+        "d": "Applying to Saylani SMIT for Flutter? What to study while you wait, how to use the course well, and when extra code review helps.",
+        "a": "Saylani’s mass IT training is free, so apply to it first. While you wait for the entry test, learn basic Dart at no cost. If you later want your own project reviewed, Flutter Lab is {mentorship} for one month.",
+        "u": "Saylani ki IT training muft hai, is liye pehle wahan apply karein. Intezar ke dauran Dart ki buniyad khud seekhein. Project review chahiye ho to Flutter Lab, {mentorship} mahina.",
+        "p": [
+            "We will not tell you to pay for something you can get free. Saylani has trained a very large number of people and its entry test rewards those who prepare. Two weeks of basic logic and English reading make a clear difference.",
+            "Large classes have one limit: nobody can read every student’s code. That is the only gap we fill. Come with a finished project, stay a month, and leave if you do not need more."
+        ],
+        "them": [
+            "You are a beginner",
+            "You cannot spend money now",
+            "You can attend regularly"
+        ],
+        "us": [
+            "You finished SMIT and want your code read",
+            "You missed the intake and want to start today",
+            "You are preparing for interviews"
+        ],
+        "ask": [
+            "When is the next entry test?",
+            "Which campus teaches mobile apps?",
+            "What attendance is required?",
+            "Is there an advanced course after this one?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "Should I leave SMIT to join you?",
+                "No. Finish the free course. Use us only for review, when you have something to show."
+            ],
+            [
+                "What should I study for the entry test?",
+                "Read the official notice first. Basic mathematics, simple logic and reading English are the usual areas for such tests."
+            ]
+        ]
+    },
+    "bano-qabil-flutter-companion": {
+        "o": "Bano Qabil",
+        "h": "Bano Qabil app course: how to get more from it",
+        "s": "Bano Qabil Flutter Course: How to Get the Most from It",
+        "k": "bano qabil flutter course",
+        "d": "A practical guide for Bano Qabil app students: weekly practice, first project and what to learn after the course ends.",
+        "a": "Bano Qabil is a free programme by Alkhidmat, and a strong place to begin. Practise at home on class days, build one small app of your own, and use paid review only later. With us that is {mentorship} for a month.",
+        "u": "Bano Qabil Alkhidmat ka muft program hai aur shuru karne ke liye behtareen hai. Har class ke din ghar par practice karein aur apni ek choti app banayein.",
+        "p": [
+            "Free courses are lost in the gaps. A student misses two classes, feels behind and stops. If that happens, go anyway. Teachers expect it.",
+            "After the course, companies ask about things a short programme has no time for: how you organise folders, how you handle a failed request, how you use Git with another person. Those are the topics to study next."
+        ],
+        "them": [
+            "You are new to programming",
+            "You want classmates and a teacher",
+            "You need a free seat"
+        ],
+        "us": [
+            "You completed the basics",
+            "You want help with Git and project structure",
+            "You are building an app for a real person"
+        ],
+        "ask": [
+            "Is there any deposit, and when is it returned?",
+            "What happens if I miss a class?",
+            "Is mobile development taught in my city?",
+            "Can I repeat the course?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "What should my first app be?",
+                "Something your family would use: a list of bills, a class timetable or a recipe book. Finish it before you start a bigger one."
+            ],
+            [
+                "What comes after the basics?",
+                "Git, calling an API, saving data on the phone and clean folders. In that order."
+            ]
+        ]
+    },
+    "erozgaar-techlift-flutter-upgrade": {
+        "o": "e-Rozgaar and TechLift",
+        "h": "After e-Rozgaar or TechLift: moving on to Flutter",
+        "s": "e-Rozgaar and TechLift: Next Step to Flutter Work",
+        "k": "e-rozgaar techlift",
+        "d": "Finished e-Rozgaar or TechLift, or still on the waiting list? A clear next step into Flutter, from first project to first client.",
+        "a": "Government programmes such as e-Rozgaar teach freelancing basics to selected people. If you have finished one, your next step is a portfolio. Flutter Lab helps with that for {mentorship} a month, with no entry test.",
+        "u": "e-Rozgaar jaise sarkari program freelancing ki buniyad sikhate hain. Us ke baad portfolio chahiye. Flutter Lab {mentorship} mahina, koi entry test nahi.",
+        "p": [
+            "These programmes give two useful things: a routine and an understanding of freelance sites. What they cannot give in a few months is a set of finished apps with your name on them.",
+            "Seats, rules and dates change with each round. Read the official website and ignore anyone who offers a seat for money."
+        ],
+        "them": [
+            "You meet the age and education rules",
+            "You want freelancing skills as well as code",
+            "You can wait for the next round"
+        ],
+        "us": [
+            "You were not selected this time",
+            "You finished and need projects to show",
+            "You want to specialise in mobile apps"
+        ],
+        "ask": [
+            "Is this the official website?",
+            "Which skills are open in this round?",
+            "Is attendance online or at a centre?",
+            "What support comes after the course?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "Should I pay someone to get a seat?",
+                "No. Apply only through the official website. A person who sells seats is cheating you."
+            ]
+        ]
+    },
+    "beyond-youtube-udemy-flutter-pakistan": {
+        "o": "video courses",
+        "h": "Stuck in Flutter tutorials? How to start building",
+        "s": "Stuck in Flutter Tutorials? How to Start Building",
+        "k": "flutter tutorials",
+        "d": "You watch, you follow, and a blank screen still scares you. A four-week plan to move from Flutter videos to your own app.",
+        "a": "If you understand every video but cannot begin alone, you do not need another course. You need a small project and someone to read it. Do the four weeks below for free. If you want review, it is {mentorship} a month.",
+        "u": "Agar video samajh aati hai lekin khud app nahi banti, to aur course ki zaroorat nahi. Choti app banayein aur kisi se code check karwayein.",
+        "p": [
+            "Week one: rebuild an app you followed, without the video. You will get stuck. Write each problem down. Week two: change it so the video would no longer help, for example new data and one new screen.",
+            "Week three: build something of your own with only three screens. Week four: delete a third of the code. That last step teaches more than it sounds, because you must understand a thing before you can remove it."
+        ],
+        "them": [
+            "You are in your first two weeks",
+            "You need one exact topic explained",
+            "You enjoy learning alone"
+        ],
+        "us": [
+            "You have finished two courses and built nothing",
+            "You get stuck for days on one error",
+            "You want honest comments on your code"
+        ],
+        "ask": [
+            "When was this course last updated?",
+            "Does it use the current version of Flutter?",
+            "Is there a project at the end?",
+            "Who answers questions?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "Are free videos bad?",
+                "No. Many are excellent. The trouble starts when watching replaces building. Try one hour of video for three hours of code."
+            ]
+        ]
+    },
+    "university-cs-se-fyp-flutter-pakistan": {
+        "o": "buying a ready project",
+        "h": "Flutter final year project: a guide for CS and SE students",
+        "s": "Flutter Final Year Project Guide for CS and SE Students",
+        "k": "flutter final year project",
+        "d": "Plan a Flutter final year project you can defend: topic, scope, structure, testing and viva questions. For students in Pakistan.",
+        "a": "A good final year project is small, finished and fully understood by you. Choose one real user, three to five features and one hard part. If you want your design and code reviewed, Flutter Lab is {mentorship} a month.",
+        "u": "Acha FYP chota, mukammal aur poora samjha hua hota hai. Ek asal user, teen se paanch features aur ek mushkil hissa chunein. Kharida hua project viva mein pakra jata hai.",
+        "p": [
+            "Examiners ask about decisions. Why this database? What happens without internet? Which part did you write? A bought project fails here, and it can also break your university’s rules. We do not sell projects or write them for you.",
+            "Plan backwards from the viva. Keep two weeks for testing and the report. Freeze features a month before. A simple app that never crashes earns more than a grand one that needs an apology."
+        ],
+        "them": [
+            "Your supervisor has time every week",
+            "Your team has already built an app",
+            "You use a different technology"
+        ],
+        "us": [
+            "You want a second pair of eyes on the design",
+            "You are the only one in the team who codes",
+            "You want to practise viva answers"
+        ],
+        "ask": [
+            "Who will use this app, and have I spoken to one of them?",
+            "What is the hard part?",
+            "What can I cut and still pass?",
+            "Can each member explain every screen?"
+        ],
+        "drop": [
+            0
+        ],
+        "q": [
+            [
+                "Will you write my project?",
+                "No. We review your plan and code and explain problems. The work must be yours, and you must be able to defend it."
+            ],
+            [
+                "What is a good topic?",
+                "One with a user you can meet: a clinic queue, a hostel mess account, a shop order book. Local problems give you real answers in the viva."
+            ]
+        ]
+    },
+    "flutter-freelancing-upwork-fiverr-pakistan": {
+        "o": "learning by trial and error",
+        "h": "Flutter freelancing from Pakistan: getting the first client",
+        "s": "Flutter Freelancing in Pakistan: Get Your First Client",
+        "k": "flutter freelancing pakistan",
+        "d": "How to find your first Flutter client on Upwork or Fiverr from Pakistan: portfolio, small offers, proposals and safe payment.",
+        "a": "Your first Flutter client usually buys something small: a bug fix, one screen or a store upload. Show two finished apps, offer one clear task and answer quickly. For review of your portfolio, Flutter Lab is {mentorship} a month.",
+        "u": "Pehla client aksar chota kaam deta hai: bug fix, ek screen ya store upload. Do mukammal apps dikhayein aur ek saaf offer dein.",
+        "p": [
+            "A new profile cannot win a full app against people with fifty reviews. It can win “fix this overflow today”. Small jobs also show you how clients write, what they forget and when to say no.",
+            "In a proposal, talk about their app in the first line. Say what you think the problem is, what you will do and when. Three short paragraphs beat a page about yourself. Keep payment on the platform until you know the client well."
+        ],
+        "them": [
+            "You already have clients and good reviews",
+            "You enjoy testing ideas alone",
+            "You have savings for a slow start"
+        ],
+        "us": [
+            "You have skills and no portfolio",
+            "You send proposals and hear nothing",
+            "You are not sure how to price a job"
+        ],
+        "ask": [
+            "What does the client really want fixed?",
+            "Do I have the code and the accounts I need?",
+            "What is not included?",
+            "When will I be paid, and by whom?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "How much can I earn?",
+                "It depends on your skill, speed and reviews, so we give no figure. Aim for five small finished jobs before you think about income."
+            ],
+            [
+                "Upwork or Fiverr?",
+                "On Upwork you answer job posts. On Fiverr buyers come to your offer. Start with the one you will check every day."
+            ]
+        ]
+    },
+    "flutter-job-interview-prep-pakistan": {
+        "o": "preparing alone",
+        "h": "Flutter interview preparation for jobs in Pakistan",
+        "s": "Flutter Interview Preparation for Jobs in Pakistan",
+        "k": "flutter interview preparation",
+        "d": "Prepare for a Flutter interview: the topics asked most, how to talk about your project, and a plan for the last two weeks.",
+        "a": "Most Flutter interviews test four things: Dart basics, state management, calling an API and one project you know well. Prepare the project first. For a live practice review, Flutter Lab is {mentorship} a month.",
+        "u": "Flutter interview mein chaar cheezen poochi jati hain: Dart, state management, API aur aap ka project. Pehle apna project tayyar karein.",
+        "p": [
+            "Interviewers open your repository and point. “Why is this here?” Go through your own code and answer that question for each folder. Where you cannot answer, change the code or learn the reason.",
+            "You do not need every state library. Know one well and be able to say when you would not use it. Then practise one task by hand: load a list from an API and show loading, error and empty screens. It comes up again and again."
+        ],
+        "them": [
+            "You have passed interviews before",
+            "A friend in the field can test you",
+            "Your project is already strong"
+        ],
+        "us": [
+            "You freeze when someone watches you code",
+            "You were rejected and do not know why",
+            "Nobody has ever read your code"
+        ],
+        "ask": [
+            "Can I explain my project in two minutes?",
+            "What was the hardest bug, and how did I find it?",
+            "What would I change if I began again?",
+            "What do I want to ask them?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "What if I do not know an answer?",
+                "Say so, then say how you would find out. A calm “I have not used that, I would check the documentation” is a good answer."
+            ]
+        ]
+    },
+    "beginners-non-cs-flutter-roadmap-pakistan": {
+        "o": "a computer science degree",
+        "h": "Learn Flutter without a CS degree or a costly laptop",
+        "s": "Learn Flutter Without a CS Degree: 8 GB Laptop Setup",
+        "k": "learn flutter without degree",
+        "d": "Start Flutter with an 8 GB Windows laptop and an Android phone. A simple setup and a 12-week plan for people without a CS degree.",
+        "a": "You can start Flutter with an 8 GB Windows laptop and an Android phone on a cable. No degree is needed to learn. Follow the 12-week plan below. If you want weekly help, Flutter Lab is {mentorship} a month.",
+        "u": "8 GB laptop aur ek Android phone se Flutter shuru ho sakta hai. Seekhne ke liye degree zaroori nahi. Neeche 12 hafte ka plan dekhein.",
+        "p": [
+            "Setup: install VS Code and the Flutter SDK, turn on USB debugging and run the app on your phone. Skip the emulator. It is the part that makes an 8 GB laptop slow, and a real phone is a better test anyway.",
+            "Plan: weeks 1 to 3, Dart only. Weeks 4 to 6, layouts. Weeks 7 to 9, lists, forms and saving data. Weeks 10 to 12, one app of your own. It feels slow at the start. People who skip Dart usually come back to it in week eight."
+        ],
+        "them": [
+            "You want a formal qualification",
+            "You plan to study abroad",
+            "You want research or theory"
+        ],
+        "us": [
+            "You come from business, arts or Matric and Inter",
+            "You want to work with your hands on a real app",
+            "You need simple explanations"
+        ],
+        "ask": [
+            "Can I give one hour a day for 12 weeks?",
+            "Does my laptop have 20 GB free?",
+            "Do I have a quiet place to work?",
+            "What small app do I want to finish?"
+        ],
+        "drop": [],
+        "q": [
+            [
+                "Is 4 GB of memory enough?",
+                "It will be painful. If you cannot upgrade yet, learn Dart in the browser with DartPad and move to full apps later."
+            ],
+            [
+                "Will companies hire me without a degree?",
+                "Some will and some will not. Freelance clients rarely ask. In both cases, work you can show matters most."
+            ]
+        ]
+    }
+}

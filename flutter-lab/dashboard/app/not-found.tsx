@@ -1,0 +1,1 @@
+export default function NF() { return <main className="login"><div className="card"><h1>Not found</h1><p style={{ margin: '10px 0 18px' }}>It may have been deleted.</p><a className="btn" href="/">Go to Home</a></div></main>; }

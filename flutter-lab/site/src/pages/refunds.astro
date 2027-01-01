@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';import { prices, settings } from '../lib/db';const t = (await prices('global')).tok, s = await settings();
+---
+<Base market="global" title="Refund policy | Flutter Lab" description="When you get your money back for a business app, custom project or mentorship, how to ask, and how long it takes."><section class="page-top"><div class="narrow"><h1>Refund policy</h1><div class="prose">
+<p>Last changed on 2 January 2027. An order keeps the terms that were on this page on the day you paid.</p>
+<h2>Business app, {t.app}</h2><p>A simple app is delivered within 7 to 10 days after we have your photos, prices and logo. You get a full refund if:</p><ul><li>we miss an agreed milestone, or</li><li>a store refuses the app because of a mistake in our work and we cannot fix it.</li></ul><p>You pay the balance of {t.balance} only after you test the app and approve it.</p>
+<h2>What is not a missed date</h2><ul><li>The review time of Apple or Google. This includes the Google test with 12 people for 14 days. We tell you before you pay if it applies to you.</li><li>Days when we wait for your material or your answer.</li><li>New requests that are not in the written scope.</li></ul>
+<h2>Custom projects</h2><p>Custom work follows the milestones in your written quote, normally 14 to 22 days. The same rule applies: if we miss an agreed milestone, you can ask for a full refund.</p>
+<h2>Mentorship</h2><p>Plans do not renew by themselves, so there is nothing to cancel. You can ask for a refund within 14 days of paying if you have not used the period.</p>
+<h2>How to ask</h2><p>Write to <a href={'mailto:' + s.email}>{s.email}</a> or on <a href={'https://wa.me/' + s.whatsapp}>WhatsApp</a> with your invoice number. Approved refunds go back by the same method you used, within 5 to 10 working days. Flutter Lab does not take a fee for a refund.</p></div></div></section></Base>

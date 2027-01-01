@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';import Form from '../../components/Form.astro';import { prices, settings } from '../../lib/db';const s = await settings(), t = (await prices('pk')).tok;
+---
+<Base market="pk" title="App Order Karein | Flutter Lab Pakistan" description="Business app ka order dein. SadaPay, NayaPay ya HBL se payment. Order number aur invoice foran milta hai." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">App ka order dein</h1><p class="lead" style="margin-bottom:40px">Do chhote hisse. Aakhir mein aap ko order number aur payment ka page milega.</p><div class="form-row"><Form market="pk" form="order" /><aside class="aside"><h2>Is ke baad</h2><ul class="ticks"><li>Invoice page khulega, jis par {t.deposit} aur account ki details hongi.</li><li>SadaPay, NayaPay ya HBL se bhejein aur screenshot wahin dein.</li><li>Hum payment check kar ke WhatsApp par rabta karte hain.</li><li>Menu, photos aur logo WhatsApp par bhej dein.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>WhatsApp par poochein: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

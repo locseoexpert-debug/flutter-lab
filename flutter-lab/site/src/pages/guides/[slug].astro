@@ -1,0 +1,5 @@
+---
+import GuidePage from '../../components/GuidePage.astro';import { post } from '../../lib/db';
+const g = await post('global', Astro.params.slug!);if (!g) return Astro.rewrite('/404/');
+---
+<GuidePage market="global" g={g} />

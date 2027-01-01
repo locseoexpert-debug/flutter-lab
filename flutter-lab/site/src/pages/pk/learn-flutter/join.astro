@@ -1,0 +1,6 @@
+---
+import Base from '../../../layouts/Base.astro';import Form from '../../../components/Form.astro';import { prices, settings } from '../../../lib/db';const s = await settings(), t = (await prices('pk')).tok;
+---
+<Base market="pk" title="Flutter Mentorship Join Karein | Flutter Lab" description="Plan chunein aur SadaPay, NayaPay ya HBL se payment karein. Khud se renew nahi hota." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">Mentorship join karein</h1><p class="lead" style="margin-bottom:40px">Do chhote hisse. Aakhir mein payment ka page khulega.</p><div class="form-row"><Form market="pk" form="mentorship" /><aside class="aside"><h2>Yaad rahe</h2><ul class="ticks"><li>Plan khud se renew nahi hota.</li><li>Payment confirm hote hi projects ka access milta hai.</li><li>Live review har Sunday raat 8 baje Zoom par.</li><li>Agar period istemal nahi kiya to 14 din mein refund maang sakte hain.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>WhatsApp par poochein: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

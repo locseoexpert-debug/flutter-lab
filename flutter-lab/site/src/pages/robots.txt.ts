@@ -1,0 +1,1 @@
+export const GET = () => new Response('User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /market/\nDisallow: /student/\n\nSitemap: https://www.flutter-lab.com/sitemap.xml\n', { headers: { 'content-type': 'text/plain' } });

@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';import { prices, settings } from '../lib/db';const t = (await prices('global')).tok, s = await settings();
+---
+<Base market="global" title="Terms of service | Flutter Lab" description="The rules for app projects and mentorship with Flutter Lab, in plain words."><section class="page-top"><div class="narrow"><h1>Terms of service</h1><div class="prose">
+<p>Last changed on 2 January 2027. Flutter Lab is run by Muhammad Numan Latif in Multan, Pakistan. When you pay an invoice, you accept these terms and the written scope of your project.</p>
+<h2>Scope and price</h2><p>We agree the screens, the price and the dates in writing. The price on your invoice does not change. New requests get their own price, and we start them only after you say yes.</p>
+<h2>Payment</h2><p>Prices are in US dollars. Each payment has an invoice page with the payment details. Use only those details. Bank and transfer fees are paid by the sender. Work starts when the money has arrived.</p>
+<h2>Your part</h2><p>You send text, photos and prices that you have the right to use. You open the store accounts in your own name and pay their fees. You are responsible for what you sell and for the laws of your business and country.</p>
+<h2>Ownership</h2><p>When the project is complete and paid, the source code made for you is yours. Open-source packages keep their own licences. We may use our general working parts again in other projects, without your brand or data.</p>
+<h2>After delivery</h2><p>We fix faults that do not match the agreed scope. Changes that Apple, Google or other companies make later are new work, and we quote for them first.</p>
+<h2>Mentorship</h2><p>You may learn from the shared projects and use parts in your own apps. You may not sell, publish or share the projects as they are. Your student login is for you only and works on two devices at a time. Do not share the login, the videos or their links. Access closes when your paid period ends. Your progress stays saved, and you continue when you renew.</p>
+<h2>Limits</h2><p>An app can help a business, but we do not promise sales, downloads or store approval dates. If something goes wrong because of our work, our responsibility is limited to the amount you paid for that project, as far as the law allows.</p>
+<h2>Questions and disputes</h2><p>Write to <a href={'mailto:' + s.email}>{s.email}</a> first. Most problems are solved with one clear message. These terms follow the law of Pakistan. Rights that your local consumer law gives you stay with you.</p></div></div></section></Base>

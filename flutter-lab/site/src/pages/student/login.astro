@@ -1,0 +1,6 @@
+---
+import Portal from '../../layouts/Portal.astro';import { current } from '../../lib/student';import { settings } from '../../lib/db';
+if (await current(Astro.cookies)) return Astro.redirect('/student/');const s = await settings();
+const e = { wrong: 'Email or password is wrong.', busy: 'Too many tries. Wait 15 minutes.', other: 'You were logged out. This happens when the account is used on a third device.' }[Astro.url.searchParams.get('err') ?? ''];
+---
+<Portal title="Student login" who={null}><div class="p-card"><h1>Student login</h1>{e && <div class="form-err" role="alert" style="margin:0">{e}</div>}<form method="post" action="/api/student/login"><div class="f"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="username" required></div><div class="f"><label for="p">Password</label><input id="p" name="pass" type="password" autocomplete="current-password" required></div><button class="btn">Log in</button></form><p><a href="/student/forgot/">I forgot my password</a></p><p style="color:var(--mute)">Not a student yet? <a href="/learn-flutter/">See the mentorship</a>, or <a href="/pk/learn-flutter/">Pakistan ke liye yahan dekhein</a>. Help: <a href={'https://wa.me/' + s.whatsapp}>WhatsApp</a></p></div></Portal>

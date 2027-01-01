@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';import Form from '../../components/Form.astro';import { prices, settings } from '../../lib/db';const s = await settings(), t = (await prices('pk')).tok;
+---
+<Base market="pk" title="App Ki 2 Screens Free | Flutter Lab Pakistan" description="Apne business ka naam bhejein. Hum aap ki app ki 2 screens free banate hain, taake faisla dekh kar karein." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">Apni app ki 2 screens free dekhein</h1><p class="lead" style="margin-bottom:40px">Aap ka naam, aap ke rang aur aap ke kuch products. Tasveerein aap ki, chahe order karein ya na karein.</p><div class="form-row"><Form market="pk" form="screens" /><aside class="aside"><h2>Kya milega</h2><ul class="ticks"><li>2 tasveerein: pehli screen aur order ya booking ki screen.</li><li>Saaf raye: abhi app faida degi ya nahi.</li><li>WhatsApp par jawab. Koi payment nahi.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>WhatsApp par poochein: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

@@ -1,0 +1,11 @@
+import 'server-only';
+// Keeps only safe formatting. Everything else (scripts, styles, event handlers, unknown frames) is removed before saving.
+const OK: Record<string, string[]> = { p: [], h2: [], h3: [], strong: [], b: [], em: [], i: [], u: [], s: [], code: [], pre: [], blockquote: [], ul: [], ol: ['start'], li: [], br: [], hr: [], a: ['href'], img: ['src', 'alt'], table: [], colgroup: [], col: [], thead: [], tbody: [], tr: [], th: ['colspan', 'rowspan'], td: ['colspan', 'rowspan'], div: ['data-youtube-video'], iframe: ['src', 'title', 'allowfullscreen'] };
+const url = (k: string, n: string, v: string) => { const s = v.trim(); if (/[\u0000-\u001f]/.test(s)) return false; if (k === 'iframe') return /^https:\/\/www\.youtube-nocookie\.com\/embed\/[\w-]{11}(\?[\w=&-]*)?$/.test(s); if (k === 'img') return /^\/media\/[0-9a-f-]{36}\.(webp|png|jpg|gif)$/.test(s); return n !== 'href' || /^(https?:\/\/|mailto:|#|\/(?![/\\]))/i.test(s); };
+export async function clean(html: string) {
+  const R = (globalThis as any).HTMLRewriter; let out = await new R().on('script,style,template,noscript,svg,math,object,embed,form,textarea,select,title,xmp,noembed,noframes,plaintext', { element(e: any) { e.remove(); } }).on('*', {
+    element(e: any) { const k = e.tagName.toLowerCase(), a = OK[k]; if (!a) return e.removeAndKeepContent(); for (const [n, v] of [...e.attributes]) if (!a.includes(n.toLowerCase()) || ((n === 'src' || n === 'href') && !url(k, n, v))) e.removeAttribute(n); if (k === 'iframe') { if (!e.getAttribute('src')) return e.remove(); e.setAttribute('loading', 'lazy'); e.setAttribute('allowfullscreen', ''); e.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); e.setAttribute('title', 'Video'); } if (k === 'img') { if (!e.getAttribute('src')) return e.remove(); e.setAttribute('loading', 'lazy'); } },
+    comments(c: any) { c.remove(); } }).onDocument({ comments(c: any) { c.remove(); }, doctype() {} }).transform(new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } })).text();
+  out = out.replace(/<(p|h2|h3)><\/\1>/g, '').trim(); return out;
+}
+export const ytId = (s: string) => { const t = s.trim(); return /^[\w-]{11}$/.test(t) ? t : t.match(/^(?:https?:\/\/)?(?:www\.|m\.)?(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})(?![\w-])/)?.[1] ?? ''; };

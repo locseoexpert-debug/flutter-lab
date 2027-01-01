@@ -1,0 +1,5 @@
+---
+import F from '../../../../components/FreeLesson.astro';import { freeLesson } from '../../../../lib/student';
+const l = await freeLesson('pk', Astro.params.slug!);if (!l) return Astro.rewrite('/404/');
+---
+<F market="pk" l={l} />

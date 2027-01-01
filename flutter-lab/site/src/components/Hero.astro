@@ -1,0 +1,25 @@
+---
+import { globalTrades, pkTrades, slip } from '../lib/trades';
+import Phone from './Phone.astro';
+const { market } = Astro.props as { market: 'global' | 'pk' };
+const pk = market === 'pk', list = pk ? pkTrades : globalTrades, [first, t] = Object.entries(list)[0];
+---
+<section class={`hero ${pk ? 'p on-dark' : 'g'}`}><div class="wrap">
+  <div class="hero-text"><slot />
+    <form class="try" action={pk ? '/pk/order/' : '/start/'} method="get">
+      <p>{pk ? 'Apni app abhi dekhein. Naam likhein:' : 'See your app now. Type your name:'}</p>
+      <label>{pk ? 'Dukan ka naam' : 'Business name'}<input name="business" maxlength="28" autocomplete="off" placeholder={t.place} data-try="name"></label>
+      <label>{pk ? 'Kaam' : 'Type of business'}<select name="trade" data-try="trade">{Object.entries(list).map(([k, x]) => <option value={k}>{x.label}</option>)}</select></label>
+    </form>
+  </div>
+  <div class="hero-stage"><Phone trade={t} pk={pk} live alt={pk ? 'Aap ki app ka namoona' : 'Example of your app on a phone'} /><div data-slip aria-hidden="true" set:html={slip(t, pk)} /></div>
+</div></section>
+<script>
+  import { globalTrades, pkTrades, screen, slip } from '../lib/trades';
+  const hero = document.querySelector('.hero')!, pk = hero.classList.contains('p'), list = pk ? pkTrades : globalTrades;
+  const n = hero.querySelector<HTMLInputElement>('[data-try=name]')!, s = hero.querySelector<HTMLSelectElement>('[data-try=trade]')!;
+  const draw = () => { const t = list[s.value], name = n.value.trim() || t.place; n.placeholder = t.place; hero.querySelector('[data-live] .ph-in')!.innerHTML = screen(t, 'menu', pk, name); hero.querySelector('[data-slip]')!.innerHTML = slip(t, pk, name); };
+  const nameOnly = () => { const v = n.value.trim() || list[s.value].place; hero.querySelectorAll('[data-shop]').forEach((e) => (e.textContent = v)); };
+  n.addEventListener('input', nameOnly); s.addEventListener('change', draw); if (n.value || s.selectedIndex) draw();
+  document.querySelectorAll<HTMLAnchorElement>('a[data-carry]').forEach((a) => a.addEventListener('click', () => { const u = new URL(a.href); if (n.value.trim()) u.searchParams.set('business', n.value.trim()); u.searchParams.set('trade', s.value); a.href = u.href; }));
+</script>

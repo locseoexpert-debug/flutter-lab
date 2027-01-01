@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import { countries } from '../../lib/market';
+---
+<Base market="global" title="App Development by Country | Flutter Lab" description="What is different about a small business app in the US, UK, Gulf, Canada, Australia and more: payments, privacy rules and good first apps.">
+<section class="page-top"><div class="wrap"><h1>Your country changes the app</h1><p class="lead">People pay in different ways, expect different things and have different privacy laws. Each page covers what matters there. The price is the same everywhere.</p><ul class="trades" style="margin-top:44px">{Object.values(countries).map(([s, n]) => <li><a href={`/app-development/${s}/`}>{n}</a></li>)}</ul></div></section></Base>

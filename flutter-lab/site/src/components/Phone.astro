@@ -1,0 +1,6 @@
+---
+import { screen, type Trade } from '../lib/trades';
+interface Props { trade?: Trade; view?: 'menu' | 'next'; pk?: boolean; name?: string; img?: string; alt: string; live?: boolean }
+const { trade, view = 'menu', pk = false, name, img, alt, live } = Astro.props;
+---
+<div class="ph" role="img" aria-label={alt} data-live={live ? '' : undefined}>{img ? <div class="ph-in"><img src={img} alt="" width="640" height="1391" loading="lazy" /></div> : <div class="ph-in" aria-hidden="true" set:html={screen(trade!, view, pk, name)} />}</div>

@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';import Form from '../components/Form.astro';import { prices, settings } from '../lib/db';const s = await settings(), t = (await prices('global')).tok;
+---
+<Base market="global" title="Free Website Check for Small Business | Flutter Lab" description="Send your website address. We look at speed, phone layout and how easy it is to buy or book, and send a short list of fixes." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">A free check of your website</h1><p class="lead" style="margin-bottom:40px">Most sites lose customers on the phone, not on the laptop. We open yours on a phone and try to buy something.</p><div class="form-row"><Form market="global" form="website" /><aside class="aside"><h2>What we look at</h2><ul class="ticks"><li>Does it open fast on mobile data?</li><li>Can a customer order or call in two taps?</li><li>Do the forms work, and where do they go?</li><li>You get a short list, with the most useful fix first.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>Or write on WhatsApp: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

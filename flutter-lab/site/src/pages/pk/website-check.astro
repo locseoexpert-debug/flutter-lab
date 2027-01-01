@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';import Form from '../../components/Form.astro';import { prices, settings } from '../../lib/db';const s = await settings(), t = (await prices('pk')).tok;
+---
+<Base market="pk" title="Website Ka Free Check | Flutter Lab Pakistan" description="Apni website ka link bhejein. Hum phone par check kar ke batate hain ke kya theek karna hai." bar={false}>
+<section class="page-top"><div class="wrap"><h1 style="max-width:22ch">Website ka free check</h1><p class="lead" style="margin-bottom:40px">Aap ke customers website phone par kholte hain. Hum bhi phone par khol kar order karne ki koshish karte hain.</p><div class="form-row"><Form market="pk" form="website" /><aside class="aside"><h2>Hum kya dekhte hain</h2><ul class="ticks"><li>Mobile data par kitni der mein khulti hai.</li><li>Do tap mein order ya call ho sakti hai ya nahi.</li><li>Form chalta hai ya nahi.</li><li>Chhoti si list, sab se zaroori kaam pehle.</li></ul><p><a href={'https://wa.me/' + s.whatsapp}>WhatsApp par poochein: +{s.whatsapp}</a></p></aside></div></div></section>
+</Base>

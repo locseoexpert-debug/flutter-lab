@@ -1,0 +1,56 @@
+---
+import '../styles/main.css';
+import { pairOf, type Market } from '../lib/market';
+import { settings } from '../lib/db';
+interface Props { market: Market; title: string; description: string; schema?: object[]; noindex?: boolean; pair?: string | null; bar?: boolean }
+const { market, title, description, schema = [], noindex = false, bar = true } = Astro.props;
+const pk = market === 'pk', path = Astro.url.pathname, s = await settings(), origin = s.site_url || 'https://www.flutter-lab.com';
+const pair = Astro.props.pair === undefined ? pairOf(path, market) : Astro.props.pair;
+const nav: [string, string][] = pk
+  ? [['/pk/business-app/', 'Business app'], ['/pk/pricing/', 'Price'], ['/pk/how-it-works/', 'Tareeqa'], ['/pk/work/', 'Hamara kaam'], ['/pk/learn-flutter/', 'Flutter seekhein']]
+  : [['/business-app/', 'Business app'], ['/pricing/', 'Price'], ['/how-it-works/', 'How it works'], ['/work/', 'Our work'], ['/learn-flutter/', 'Learn Flutter']];
+const cta = pk ? ['/pk/order/', 'Order karein'] : ['/start/', 'Get a quote'];
+const wa = `https://wa.me/${s.whatsapp}?text=${encodeURIComponent(pk ? 'Assalam o alaikum. Mujhe business app ke bare mein poochna hai.' : 'Hi, I have a question about an app for my business.')}`;
+const other = pk ? 'global' : 'pk', swHref = `/market/${other}/?to=${pair ?? (pk ? '/' : '/pk/')}`;
+const org = { '@type': 'Organization', '@id': origin + '/#org', name: 'Flutter Lab', url: origin + '/', logo: origin + '/apple-touch-icon.png', email: s.email, telephone: '+' + s.whatsapp, description: 'Flutter Lab builds iPhone and Android apps for small businesses at a fixed price and mentors people who learn Flutter.', knowsAbout: ['Flutter', 'Dart', 'Mobile app development', 'Restaurant ordering apps', 'Booking apps'], areaServed: 'Worldwide', founder: { '@id': origin + '/#numan' }, contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: '+' + s.whatsapp, email: s.email, availableLanguage: ['English', 'Urdu'] }, address: { '@type': 'PostalAddress', addressLocality: 'Multan', addressCountry: 'PK' }, sameAs: [s.youtube, s.facebook, s.instagram, s.x].filter(Boolean) };
+const person = { '@type': 'Person', '@id': origin + '/#numan', name: 'Muhammad Numan Latif', url: origin + '/about/', image: origin + '/img/numan.webp', jobTitle: 'Founder and Flutter developer', worksFor: { '@id': origin + '/#org' }, sameAs: ['https://github.com/muhammadnumanlatif'] };
+const graph = JSON.stringify({ '@context': 'https://schema.org', '@graph': [org, person, ...schema] }).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang={pk ? 'en-PK' : 'en'}>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
+<meta name="description" content={description}><link rel="canonical" href={origin + path}>
+{noindex && <meta name="robots" content="noindex,nofollow">}
+{!noindex && pair && <><link rel="alternate" hreflang="en-pk" href={origin + (pk ? path : pair)}><link rel="alternate" hreflang="en" href={origin + (pk ? pair : path)}><link rel="alternate" hreflang="x-default" href={origin + (pk ? pair : path)}></>}
+<meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={origin + path}><meta property="og:type" content="website"><meta property="og:image" content={`${origin}/img/share-${market}.png`}><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F4F0E8">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json" set:html={graph} is:inline></script>
+</head>
+<body>
+<a class="skip" href="#main">{pk ? 'Seedha content par jayein' : 'Skip to content'}</a>
+<div class="note-bar" id="wrong-site" hidden data-market={market}><div class="wrap"><span>{pk ? 'This page is for customers in Pakistan, in rupees.' : 'You are in Pakistan? We have a separate site with PKR prices.'}</span><a href={swHref} rel="nofollow">{pk ? 'Go to the US and worldwide site' : 'Open the Pakistan site'}</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href={pk ? '/pk/' : '/'}><img src="/img/mark.webp" alt="" width="38" height="38">Flutter Lab{pk && <span class="vh"> Pakistan</span>}</a>
+  <nav class="nav" aria-label={pk ? 'Menu' : 'Main'}>{nav.map(([h, l]) => <a href={h} aria-current={path.startsWith(h) ? 'page' : undefined}>{l}</a>)}<a class="site-pick" href={swHref} rel="nofollow">{pk ? 'Worldwide site' : 'Pakistan site'}</a><a class="btn" href={cta[0]}>{cta[1]}</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Mobile">{nav.map(([h, l]) => <a href={h}>{l}</a>)}{pk && <a href="/pk/app-development/">Sheher</a>}<a href={pk ? '/pk/guides/' : '/guides/'}>Guides</a><a href={swHref} rel="nofollow">{pk ? 'Go to the US and worldwide site' : 'Go to the Pakistan site (PKR)'}</a><a class="btn" href={cta[0]}>{cta[1]}</a></nav></details>
+</div></header>
+<main id="main"><slot /></main>
+{bar && <div class="mob-bar"><a class="btn wa" href={wa}>WhatsApp</a><a class="btn" href={cta[0]}>{cta[1]}</a></div>}
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="stack"><a class="logo" href={pk ? '/pk/' : '/'}><img src="/img/mark.webp" alt="" width="38" height="38">Flutter Lab</a><p>{pk ? 'Dukanon, restaurants aur clinics ke liye Android aur iPhone apps. Multan se, poore Pakistan ke liye.' : 'iPhone and Android apps for small businesses, at a fixed price. Built in Multan, Pakistan, for clients anywhere.'}</p><p><a href={'https://wa.me/' + s.whatsapp}>WhatsApp +{s.whatsapp.replace(/^(\d\d)(\d{3})(\d+)$/, '$1 $2 $3')}</a><br><a href={'mailto:' + s.email}>{s.email}</a></p></div>
+    {(pk ? [
+      ['App', [['/pk/business-app/', 'Business app'], ['/pk/pricing/', 'Price'], ['/pk/app-development/', 'Aap ka sheher'], ['/pk/free-screens/', '2 screens free'], ['/pk/website-check/', 'Free website check']]],
+      ['Flutter seekhein', [['/pk/learn-flutter/', 'Mentorship'], ['/student/', 'Student login'], ['/pk/learn-flutter/compare/', 'Institute ya mentorship'], ['/verify-certificate/', 'Certificate check']]],
+      ['Flutter Lab', [['/pk/about/', 'Hamare bare mein'], ['/pk/guides/', 'Guides'], ['/pk/track/', 'Payment check karein'], ['/pk/refunds/', 'Refund'], ['/pk/terms/', 'Shara’it'], ['/pk/privacy/', 'Privacy']]],
+    ] : [
+      ['Apps', [['/business-app/', 'Business app'], ['/pricing/', 'Price'], ['/app-development/', 'Countries'], ['/free-screens/', 'Two free screens'], ['/website-check/', 'Free website check']]],
+      ['Learn', [['/learn-flutter/', 'Flutter mentorship'], ['/student/', 'Student login'], ['/verify-certificate/', 'Check a certificate']]],
+      ['Flutter Lab', [['/about/', 'About'], ['/guides/', 'Guides'], ['/track/', 'Check a payment'], ['/refunds/', 'Refunds'], ['/terms/', 'Terms'], ['/privacy/', 'Privacy']]],
+    ]).map(([t, l]) => <div><h2>{t as string}</h2><ul>{(l as string[][]).map(([h, n]) => <li><a href={h}>{n}</a></li>)}</ul></div>)}
+  </div>
+  <div class="foot-end"><span>© {new Date().getFullYear()} Flutter Lab</span>{([['YouTube', s.youtube], ['Instagram', s.instagram], ['Facebook', s.facebook], ['X', s.x]] as const).filter((x) => x[1]).map(([n, h]) => <a href={h} rel="me noopener">{n}</a>)}<a href={swHref} rel="nofollow">{pk ? 'US and worldwide site' : 'Pakistan site'}</a></div>
+</div></footer>
+<script is:inline>(function(){var m=document.cookie.match(/fl_country=(\w+)/),c=/fl_market=/.test(document.cookie),b=document.getElementById('wrong-site');if(m&&!c&&((b.dataset.market==='pk')!==(m[1]==='PK'))&&m[1]!=='XX'&&m[1]!=='T1')b.hidden=false;try{if(!sessionStorage.fl_src){var q=new URLSearchParams(location.search),s=q.get('utm_source');sessionStorage.fl_src=(s?[s,q.get('utm_medium'),q.get('utm_campaign')].filter(Boolean).join(' / '):document.referrer&&new URL(document.referrer).host!==location.host?new URL(document.referrer).host:'direct').slice(0,120)}}catch(e){}})()</script>
+</body></html>

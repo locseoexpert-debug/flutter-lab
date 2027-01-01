@@ -1,0 +1,4 @@
+---
+import Portal from '../../layouts/Portal.astro';import { settings } from '../../lib/db';const s = await settings(), sent = Astro.url.searchParams.get('sent'), busy = Astro.url.searchParams.get('err');
+---
+<Portal title="New password" who={null}><div class="p-card"><h1>New password</h1>{sent ? <><p class="good" role="status">If we know this email, a link is on its way. It works for one hour.</p><p>Nothing after a few minutes? <a href={`https://wa.me/${s.whatsapp}?text=${encodeURIComponent('Hi, I need a new login link for the student portal. My email is: ')}`}>Ask for the link on WhatsApp</a>.</p></> : <>{busy && <div class="form-err" role="alert" style="margin:0">Too many tries. Wait an hour, or ask on WhatsApp.</div>}<form method="post" action="/api/student/forgot"><div class="f"><label for="e">Your email</label><input id="e" name="email" type="email" required></div><button class="btn">Send me a link</button></form></>}</div></Portal>

@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import { posts } from '../../lib/db';const list = await posts('global');
+---
+<Base market="global" title="Guides for Small Business Owners | Flutter Lab" description="Plain guides on app cost, paying a developer abroad and when your own app makes sense. Every price has a link and a date.">
+<section class="page-top"><div class="wrap"><h1>Read this before you spend</h1><p class="lead">Every price has a link to the page where we read it, and the date we checked.</p><ul class="list" style="margin-top:40px">{list.map((x) => <li><a href={`/guides/${x.slug}/`}><h3>{x.title}</h3><p>{x.description}</p></a></li>)}</ul></div></section></Base>

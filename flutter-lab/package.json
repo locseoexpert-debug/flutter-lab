@@ -1,0 +1,1 @@
+{"name":"flutter-lab","private":true,"type":"module","scripts":{"deploy":"node scripts/deploy.mjs"}}

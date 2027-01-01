@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';import { db, hashIp, money, tooMany } from '../lib/db';
+let msg = '', hit: any = null;
+if (Astro.request.method === 'POST') {
+  const f = await Astro.request.formData(), no = Number(String(f.get('no') ?? '').replace(/\D/g, '')) - 1000, k = String(f.get('key') ?? '').trim().toLowerCase();
+  if (await tooMany('track:' + (await hashIp(Astro.request)), 8, 900) || (no > 0 && (await tooMany('trackno:' + no, 12, 3600)))) msg = 'Too many tries. Wait a while and try again.';
+  else {
+    const r: any = no > 0 && k ? await db().prepare("SELECT i.id,i.status,i.total,i.currency,i.label,c.email,c.phone FROM invoices i JOIN customers c ON c.id=i.customer_id WHERE i.id=? AND i.market='global' AND i.status<>'draft'").bind(no).first() : null;
+    if (r && r.email && r.email === k) hit = r; else msg = 'We found no invoice with this number and email. Check both.';
+  }
+}
+const st: Record<string, string> = { sent: 'Waiting for payment', review: 'We are checking your payment', paid: 'Paid', void: 'Cancelled' };
+---
+<Base market="global" title="Check a Payment | Flutter Lab" description="See the status of your Flutter Lab invoice with its number and your email."><section class="page-top"><div class="narrow"><h1>Check a payment</h1><p class="lead" style="margin-bottom:32px">Write the invoice number, like FL-1001, and the email you gave us.</p>
+{hit && <div class="paper" role="status" style="margin-bottom:28px"><span class:list={['state', { paid: hit.status === 'paid' }]}>{st[hit.status]}</span><p style="font:600 28px var(--d);margin-top:14px">FL-{1000 + hit.id}, {money(hit.total, hit.currency)}</p></div>}
+<form class="form" method="post"><div class="form-err" role="alert">{msg}</div><fieldset><div class="f"><label for="no">Invoice number</label><input id="no" name="no" required maxlength="12" autocomplete="off"></div><div class="f"><label for="key">Email</label><input id="key" name="key" required type="email" maxlength="120" autocomplete="off"></div><button class="btn" style="justify-self:start">Check status</button></fieldset></form></div></section></Base>

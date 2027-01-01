@@ -1,0 +1,4 @@
+---
+import Base from '../../layouts/Base.astro';import { settings } from '../../lib/db';const s = await settings();
+---
+<Base market="pk" title="Shukriya | Flutter Lab" description="Form received" noindex pair={null} bar={false}><section><div class="narrow stack"><h1>Aap ka message mil gaya</h1><p class="lead">Hum WhatsApp par rabta karenge. Jaldi ho to khud message kar dein.</p><div class="acts"><a class="btn wa" href={'https://wa.me/' + s.whatsapp}>WhatsApp karein</a><a class="btn line" href="/pk/guides/">Guides parhein</a></div></div></section></Base>

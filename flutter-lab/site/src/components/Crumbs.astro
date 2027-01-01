@@ -1,0 +1,6 @@
+---
+const { items } = Astro.props as { items: [string, string?][] };
+const o = 'https://www.flutter-lab.com', ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, h], i) => ({ '@type': 'ListItem', position: i + 1, name, item: o + (h ?? Astro.url.pathname) })) }).replace(/</g, '\\u003c');
+---
+<script type="application/ld+json" is:inline set:html={ld}></script>
+<nav class="crumb" aria-label="Breadcrumb">{items.map(([t, h], i) => i === 0 ? <a href={h}>{t}</a> : <span>{h ? <a href={h}>{t}</a> : t}</span>)}</nav>

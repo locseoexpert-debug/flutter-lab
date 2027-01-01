@@ -1,0 +1,5 @@
+---
+const { items, title } = Astro.props as { items: [string, string][]; title?: string };
+---
+{title && <div class="head"><h2>{title}</h2></div>}
+<div class="faq">{items.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>

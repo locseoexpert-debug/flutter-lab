@@ -1,0 +1,1 @@
+{"name":"flutter-lab-site","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"wrangler dev --persist-to ../.data","deploy":"astro build && wrangler deploy"},"dependencies":{"@astrojs/cloudflare":"14.4.11","astro":"7.5.8","marked":"18.4.5"},"devDependencies":{"wrangler":"4.177.0"}}

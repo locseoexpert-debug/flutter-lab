@@ -1,0 +1,5 @@
+---
+import Base from '../../../layouts/Base.astro';import K from '../../../data/pk-courses.json';
+---
+<Base market="pk" title="Flutter Institute or Mentorship in Pakistan? | Flutter Lab" description="PNY, NexusBerry, Aptech, Saylani, Bano Qabil and more: who each one suits, what to ask before you pay, and when a mentorship is enough.">
+<section class="page-top"><div class="wrap"><h1>Institute ya mentorship?</h1><p class="lead">Each page says who the institute suits, who we suit, and what to ask before you pay. Sometimes the honest answer is: go to the institute.</p><ul class="list" style="margin-top:40px">{Object.entries(K as any).filter(([k]) => k !== 'month').map(([k, v]: any) => <li><a href={`/pk/learn-flutter/${k}/`}><h3>{v.h}</h3><p>{v.d}</p></a></li>)}</ul></div></section></Base>

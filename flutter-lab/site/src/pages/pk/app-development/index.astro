@@ -1,0 +1,5 @@
+---
+import Base from '../../../layouts/Base.astro';import { prices } from '../../../lib/db';import { cities, cityKey } from '../../../lib/market';import C from '../../../data/pk-cities.json';const p = await prices('pk');
+---
+<Base market="pk" title="App Development in Your City, Pakistan | Flutter Lab" description="Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar aur Sialkot ke business ke liye apps. Har sheher ka page alag.">
+<section class="page-top"><div class="wrap"><h1>Aap ka sheher</h1><p class="lead">Lahore ka restaurant aur Sialkot ka exporter ek jaisi app nahi chahte. Har page us sheher ke kaam ke hisaab se likha hai.</p><ul class="list" style="margin-top:40px">{cities.map((k) => { const c = (C as any)[cityKey(k)]; return <li><a href={`/pk/app-development/${k}/`}><h3>{c.n}</h3><p>{p.fill(c.biz.d)}</p></a></li>; })}</ul></div></section></Base>

@@ -1,0 +1,15 @@
+export const STAGES = [['new', 'New'], ['contacted', 'Contacted'], ['quoted', 'Quote sent'], ['won', 'Won'], ['lost', 'Lost']] as const;
+export const ORDER = [['draft', 'Waiting for quote'], ['new', 'New'], ['deposit', 'Deposit paid'], ['building', 'Building'], ['testing', 'Customer is testing'], ['store', 'In store review'], ['done', 'Done'], ['cancelled', 'Cancelled']] as const;
+export const INVOICE: Record<string, string> = { draft: 'Draft', sent: 'Waiting for payment', review: 'Check payment', paid: 'Paid', void: 'Cancelled' };
+export const KIND: Record<string, string> = { quote: 'Quote request', order: 'App order', mentorship: 'Mentorship', screens: 'Two free screens', website: 'Website check', manual: 'Added by hand' };
+export const PAY: Record<string, string> = { payoneer: 'Payoneer', usd_bank: 'US bank transfer', remitly: 'Remitly', later: 'Decides later', sadapay: 'SadaPay', nayapay: 'NayaPay', hbl: 'HBL bank', '': 'Not chosen' };
+export const label = (l: readonly (readonly [string, string])[], k: string) => l.find((x) => x[0] === k)?.[1] ?? k;
+export const MARKET: Record<string, string> = { pk: 'Pakistan', global: 'Worldwide', both: 'Both' };
+export const money = (n: number, c: string) => { const v = n / 100; return (c === 'PKR' ? 'PKR ' : '$') + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
+export const day = (d?: string | null) => d ? new Date(d.includes('T') ? d : d.length === 10 ? d + 'T12:00Z' : d.replace(' ', 'T') + 'Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Karachi' }) : '';
+export const time = (d: string) => new Date(d.includes('T') ? d : d.replace(' ', 'T') + 'Z').toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Karachi' });
+export const no = (id: number) => 'FL-' + (1000 + id);
+export const today = () => new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+export const waNumber = (p: string, market: string) => { let d = p.replace(/\D/g, '').replace(/^00/, ''); if (market === 'pk' && d.startsWith('0')) d = '92' + d.slice(1); return d; };
+export const tradeName = (s: string) => s.replace(/-app$/, '').replace(/-/g, ' ');
+export const LEADTONE: Record<string, string> = { new: 'hot', won: 'good' };

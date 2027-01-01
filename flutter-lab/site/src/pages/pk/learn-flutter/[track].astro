@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro';import Faq from '../../../components/Faq.astro';import Crumbs from '../../../components/Crumbs.astro';import { prices } from '../../../lib/db';import K from '../../../data/pk-courses.json';
+const k = Astro.params.track!, v = k !== 'month' && Object.hasOwn(K, k) ? (K as any)[k] : null;if (!v) return Astro.rewrite('/404/');const p = await prices('pk');
+---
+<Base market="pk" title={v.s} description={p.fill(v.d)}>
+<section class="page-top"><div class="wrap"><Crumbs items={[['Flutter Lab', '/pk/'], ['Flutter seekhein', '/pk/learn-flutter/'], ['Compare', '/pk/learn-flutter/compare/'], [v.o || v.h]]} /><h1 style="max-width:20ch">{v.h}</h1><div class="two top-al"><p class="answer">{p.fill(v.a)}</p><p class="answer ur">{p.fill(v.u)}</p></div></div></section>
+<section class="sec-white"><div class="wrap two top-al"><h2>The difference</h2><div class="stack" style="font-size:18.5px">{v.p.map((x: string) => <p>{p.fill(x)}</p>)}</div></div></section>
+<section><div class="wrap two top-al"><div class="stack"><h2 style="font-size:34px">{v.o ? `Choose ${v.o} if` : 'Choose another way if'}</h2><ul class="ticks">{v.them.map((x: string) => <li>{p.fill(x)}</li>)}</ul></div><div class="stack"><h2 style="font-size:34px">Choose Flutter Lab if</h2><ul class="ticks">{v.us.map((x: string) => <li>{p.fill(x)}</li>)}</ul></div></div></section>
+{v.ask?.length > 0 && <section class="sec-deep"><div class="wrap two top-al"><h2>Ask this before you pay anyone</h2><ul class="ticks">{v.ask.map((x: string) => <li>{p.fill(x)}</li>)}</ul></div></section>}
+<section class="sec-white"><div class="narrow"><Faq title="Questions" items={v.q.map(([a, b]: string[]) => [p.fill(a), p.fill(b)])} /><div class="acts" style="margin-top:36px"><a class="btn" href="/pk/learn-flutter/join/">Join karein, {p.tok.mentorship} mahina</a><a class="btn line" href="/pk/learn-flutter/compare/">Doosre comparisons</a></div></div></section>
+</Base>

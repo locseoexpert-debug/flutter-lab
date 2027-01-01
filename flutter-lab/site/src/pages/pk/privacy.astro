@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';import { prices, settings } from '../../lib/db';const t = (await prices('pk')).tok, s = await settings();
+---
+<Base market="pk" title="Privacy | Flutter Lab" description="Flutter Lab aap ki kaun si maloomat leta hai, kyun, aur kaise delete karwayen."><section class="page-top"><div class="narrow"><h1>Privacy</h1><div class="prose">
+<p>Aakhri tabdeeli: 2 January 2027. Aap ke data ke zimmedar Muhammad Numan Latif hain, Flutter Lab, Multan.</p>
+<h2>Hum kya lete hain</h2><ul><li>Jo aap form mein likhte hain: naam, WhatsApp number, email, business, sheher aur message.</li><li>Order, invoice, transaction ID aur woh screenshot jo aap upload karte hain.</li><li>Students ke liye: kaun sa lesson dekha, kahan ruke, aap ke sawal aur aakhri login.</li><li>Aap kis ad ya page se aaye, taake humein pata ho kaun sa ad kaam karta hai.</li></ul><p>Hum PIN, OTP, password ya card number kabhi nahi mangte. Koi hamare naam se maange to na dein.</p>
+<h2>Kyun lete hain</h2><p>Jawab dene, kaam karne, invoice banane aur hisaab rakhne ke liye. Hum data nahi bechte.</p>
+<h2>Kaun dekh sakta hai</h2><p>Website, database aur screenshots Cloudflare par rakhe hain. SadaPay, NayaPay aur HBL ke apne privacy rules hain.</p>
+<h2>Cookies</h2><p>Do chhoti cookies. Ek yaad rakhti hai ke aap ne Pakistan wali site chuni ya worldwide. Doosri ek din ke liye mulk yaad rakhti hai. Students ke liye ek login cookie bhi. Ads wali koi cookie nahi. Lesson videos YouTube ke privacy mode se chalti hain.</p>
+<h2>Kitni der rakhte hain</h2><p>Jo message project na bane woh 24 mahine ke andar delete hota hai. Orders aur invoices tax qanoon ke mutabiq rakhte hain.</p>
+<h2>Aap ka haq</h2><p>Kisi bhi waqt apna data dekhne, theek karwane ya delete karwane ke liye <a href={'mailto:' + s.email}>{s.email}</a> ya <a href={'https://wa.me/' + s.whatsapp}>WhatsApp</a> par likhein. 30 din mein jawab milta hai.</p></div></div></section></Base>

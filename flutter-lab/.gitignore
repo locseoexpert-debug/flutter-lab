@@ -1,0 +1,11 @@
+node_modules
+dist
+.astro
+.next
+.open-next
+.wrangler
+.data
+.dev.vars
+next-env.d.ts
+*.tsbuildinfo
+lib/migrations.json

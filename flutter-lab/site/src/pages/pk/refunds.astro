@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';import { prices, settings } from '../../lib/db';const t = (await prices('pk')).tok, s = await settings();
+---
+<Base market="pk" title="Refund ki shara’it | Flutter Lab" description="Business app, custom project aur mentorship ka refund kab milta hai, kaise maangein aur kitne din lagte hain."><section class="page-top"><div class="narrow"><h1>Refund ki shara’it</h1><div class="prose">
+<p>Aakhri tabdeeli: 2 January 2027. Aap ke order par wohi shara’it lagti hain jo payment ke din is page par thin.</p>
+<h2>Business app, {t.app}</h2><p>Aam app 7 se 10 din mein tayyar hoti hai. Din tab se ginte hain jab photos, rates aur logo mil jayein. Poora refund milta hai agar:</p><ul><li>hum tay shuda milestone par kaam na dein, ya</li><li>store hamari ghalti ki wajah se app reject kare aur hum theek na kar sakein.</li></ul><p>Baqi {t.balance} aap tab dete hain jab app test kar ke pasand karein.</p>
+<h2>Yeh der mein shamil nahi</h2><ul><li>Google aur Apple ke review ka waqt. Is mein Google ka 12 logon ke saath 14 din ka test bhi hai. Aap par lagta hai ya nahi, hum payment se pehle batate hain.</li><li>Woh din jab hum aap ki photos ya jawab ka intezar karte hain.</li><li>Nayi cheezein jo likhe hue scope mein nahi thin.</li></ul>
+<h2>Custom project</h2><p>Custom kaam aap ke likhe hue quote ke milestones par chalta hai, aam taur par 14 se 22 din. Agar hum milestone miss karein to aap poora refund maang sakte hain.</p>
+<h2>Mentorship</h2><p>Plan khud se renew nahi hota. Payment ke 14 din ke andar refund maang sakte hain, agar aap ne woh period istemal nahi kiya.</p>
+<h2>Refund kaise maangein</h2><p><a href={'https://wa.me/' + s.whatsapp}>WhatsApp</a> ya <a href={'mailto:' + s.email}>{s.email}</a> par apna invoice number bhejein. Manzoor hone par paise usi tareeqe se wapas aate hain jis se aaye the, 5 se 10 kaam ke dinon mein. Hum refund ki koi fee nahi lete.</p></div></div></section></Base>

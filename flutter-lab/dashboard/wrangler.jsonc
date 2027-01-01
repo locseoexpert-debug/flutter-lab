@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "flutter-lab-dashboard",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "flutter-lab-dashboard" }],
+  "observability": { "enabled": true },
+  // "npm run setup" writes your own database id here. The website uses the same database and the same file storage.
+  "d1_databases": [{ "binding": "DB", "database_name": "flutter-lab-d1", "database_id": "29c9e00d-2cdf-404d-9050-5ed93b932bb7", "migrations_dir": "../db/migrations" }],
+  "r2_buckets": [{ "binding": "RECEIPTS", "bucket_name": "flutter-lab-receipts-r2" }]
+}

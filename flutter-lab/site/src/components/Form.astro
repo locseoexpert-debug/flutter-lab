@@ -1,0 +1,40 @@
+---
+import { forms, type Field } from '../lib/forms';
+import { globalTrades, pkTrades } from '../lib/trades';
+import { prices, E } from '../lib/db';
+const { market, form } = Astro.props as { market: 'global' | 'pk'; form: string };
+const def = forms[market][form], pk = market === 'pk', p = await prices(market), q = Astro.url.searchParams;
+const tok = (s?: string) => p.fill((s ?? '').replace(/\{(m\d+)\}/g, (_, k) => (p.by[k] ? p.f(p.by[k].price) : '')));
+const list = Object.entries(pk ? pkTrades : globalTrades).map(([k, t]) => [k, t.label]);
+const val = (f: Field) => q.get(f.n)?.slice(0, f.max ?? 100) ?? '';
+const many = def.steps.length > 1, site = E.TURNSTILE_SITE_KEY;
+---
+<form class="form" method="post" action="/api/submit" data-form novalidate data-miss={pk ? 'Yeh zaroori hai.' : 'This is needed.'} data-mail={pk ? 'Email sahi likhein.' : 'Write a full email address.'}>
+  <input type="hidden" name="_market" value={market}><input type="hidden" name="_form" value={form}><input type="hidden" name="_page" value={Astro.url.pathname}><input type="hidden" name="_source" data-src>
+  <label class="hp" aria-hidden="true">Leave empty<input name="company_site" tabindex="-1" autocomplete="off"></label>
+  <div class="form-err" role="alert">{q.get('err') === 'busy' ? (pk ? 'Bohat zyada koshish. Thori der baad dobara bhejein ya WhatsApp karein.' : 'Too many tries. Wait a few minutes, or message us on WhatsApp.') : q.get('err') ? (pk ? 'Kuch khaane khali hain. Dobara check karein.' : 'Something is missing. Check the form and send it again.') : ''}</div>
+  {many && <ol class="steps-bar">{def.steps.map((s, i) => <li class={i ? '' : 'on'}>{s.title}</li>)}</ol>}
+  {def.steps.map((s, i) => <fieldset class={i ? '' : 'on'}><legend>{s.title}</legend>{s.fields.map((f) => {
+    const id = `${form}-${f.n}`;
+    if (f.t === 'radio') return <div class="f" role="radiogroup" aria-labelledby={id} data-req={f.req ? '' : undefined}><span class="l" id={id}>{f.l}</span><div class="opts">{f.opts!.map(([v, l, h], n) => <label class="opt"><input type="radio" name={f.n} value={v} required={f.req} checked={val(f) ? val(f) === v : n === 0 && f.n === 'need'}><b>{l}</b>{h && <small>{tok(h)}</small>}</label>)}</div></div>;
+    const a = { id, name: f.n, required: f.req, maxlength: f.max, autocomplete: (f.ac ?? 'off') as any, placeholder: f.ph, 'aria-describedby': f.hint ? id + '-h' : undefined };
+    return <div class="f"><label for={id}>{f.l}</label>{f.t === 'select' ? <select id={id} name={f.n} required={f.req}><option value="">{pk ? 'Chunein' : 'Choose one'}</option>{list.map(([v, l]) => <option value={v} selected={val(f) === v}>{l}</option>)}<option value="other">{pk ? 'Kuch aur' : 'Something else'}</option></select> : f.t === 'area' ? <textarea {...a}>{val(f)}</textarea> : <input type={f.t ?? 'text'} {...a} value={val(f)}>}{f.hint && <small id={id + '-h'}>{f.hint}</small>}</div>;
+  })}</fieldset>)}
+  {site && <div class="cf-turnstile" data-sitekey={site}></div>}
+  <div class="form-foot">{many && <button type="button" class="btn line back" hidden>{pk ? 'Peechay' : 'Back'}</button>}{many && <button type="button" class="btn next">{pk ? 'Agla qadam' : 'Continue'}</button>}<button class="btn send">{def.button}</button></div>
+  <small>{pk ? <>Hum aap ka number sirf is kaam ke liye istemal karte hain. <a href="/pk/privacy/">Privacy</a>. Password, PIN ya OTP kabhi na bhejein.</> : <>We use your details to reply to you, and for nothing else. See <a href="/privacy/">privacy</a>. Never send us a password or card number.</>}</small>
+</form>
+{site && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-form]').forEach((f) => {
+    const sets = [...f.querySelectorAll('fieldset')], bar = [...f.querySelectorAll('.steps-bar li')], back = f.querySelector<HTMLButtonElement>('.back'), next = f.querySelector<HTMLButtonElement>('.next'), send = f.querySelector<HTMLButtonElement>('.send')!;
+    let at = 0; try { f.querySelector<HTMLInputElement>('[data-src]')!.value = sessionStorage.fl_src ?? ''; } catch {}
+    const show = (n: number, focus = true) => { at = n; sets.forEach((s, i) => s.classList.toggle('on', i === n)); bar.forEach((b, i) => b.classList.toggle('on', i <= n)); if (back) back.hidden = n === 0; if (next) next.hidden = n === sets.length - 1; send.hidden = n !== sets.length - 1; if (focus) { f.scrollIntoView({ block: 'start' }); sets[n].querySelector<HTMLElement>('input:not([type=hidden]),select,textarea')?.focus({ preventScroll: true }); } };
+    const check = (s: Element) => { let bad: HTMLElement | null = null;
+      s.querySelectorAll('.f').forEach((w) => { w.classList.remove('bad'); w.querySelector('.err')?.remove(); const e = w.querySelector<HTMLInputElement>('input,select,textarea')!; const ok = e.type === 'radio' ? !e.required || !!w.querySelector(':checked') : e.checkValidity() && (!e.required || e.value.trim() !== ''); e.removeAttribute('aria-invalid');
+        if (!ok) { w.classList.add('bad'); e.setAttribute('aria-invalid', 'true'); const m = document.createElement('span'); m.className = 'err'; m.textContent = e.type === 'email' && e.value ? f.dataset.mail! : f.dataset.miss!; w.append(m); bad ??= e; } }); (bad as HTMLElement | null)?.focus(); return !bad; };
+    if (sets.length > 1) { f.classList.add('js'); show(0, false); next!.onclick = () => check(sets[at]) && show(at + 1); back!.onclick = () => show(at - 1); }
+    f.addEventListener('submit', (e) => { if (sets.length > 1 && at < sets.length - 1) { e.preventDefault(); if (check(sets[at])) show(at + 1); return; } if (!check(sets[at])) { e.preventDefault(); return; } send.disabled = true; });
+    window.addEventListener('pageshow', () => (send.disabled = false));
+  });
+</script>
